@@ -1,0 +1,86 @@
+/* VOICE: friendly and quick for kids (8–12) practising on a phone; calm and clear for parents
+   IDEA: a lantern-lit exam notebook: marigold band on top, cards below like pages
+   PICTURE: the working quiz card itself; a string of lanterns over the header
+   COLOUR and TYPE: marigold #ffb627, plum ink #2a1638, magenta accent #d61f69; Baloo 2 + Inter
+   LAYOUT: one column max 680px, stacked cards, 48px touch targets */
+:root{color-scheme:light dark;
+--bg:#fff6e3;--ink:#2a1638;--soft:#6b5a78;--band:#ffb627;--bandink:#2a1638;--card:#fff;--line:#f0dcb8;
+--acc:#d61f69;--ok:#178a4a;--okbg:#e3f6ea;--no:#c2262e;--nobg:#fde7e8}
+@media(prefers-color-scheme:dark){:root{
+--bg:#170d2b;--ink:#f6ecff;--soft:#c3b3d6;--band:#2b1850;--bandink:#ffd36b;--card:#24163f;--line:#3d2a63;
+--acc:#ff5c9d;--ok:#5fd892;--okbg:#123a26;--no:#ff7a80;--nobg:#3f1620}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.big{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,8vw,46px);font-weight:800;text-wrap:balance}
+h2{font-size:26px;font-weight:800;margin:0 0 12px}
+h3{font-size:20px;font-weight:800}
+a{color:inherit}
+.band{background:var(--band);color:var(--bandink);padding:max(8px,env(safe-area-inset-top)) max(5vw,16px) 60px}
+.band p{margin:6px 0 0;font-weight:600}
+.band .nav{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px}
+.band .nav button,.band .nav a{background:transparent;border:0;color:inherit;font:600 15px Inter,sans-serif;padding:10px 4px;cursor:pointer;text-decoration:none;min-height:44px}
+.lamps{display:block;width:100%;height:56px}
+.wrap{max-width:680px;margin:0 auto}
+main .wrap{padding:0 16px 48px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 10px 30px -14px rgba(60,20,80,.35)}
+.lift{margin-top:-40px;position:relative}
+.stack>*+*{margin-top:12px}
+button{font:inherit;cursor:pointer;border-radius:14px;min-height:48px}
+button:focus-visible,textarea:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.main{background:var(--acc);color:#fff;border:0;padding:10px 22px;font-weight:600}
+.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);padding:8px 16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.row>.main{flex:1 1 auto}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.pick button{background:var(--card);color:var(--ink);border:2px solid var(--line);padding:22px 12px;font:800 26px "Baloo 2",sans-serif}
+.pick button:hover{border-color:var(--acc)}
+.exam{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);padding:16px 18px;border-radius:18px}
+.exam:hover{border-color:var(--acc)}
+.exam .t{font:800 21px/1.15 "Baloo 2",sans-serif;display:block;margin:4px 0}
+.exam .m{color:var(--soft);font-size:14px;display:flex;gap:6px 14px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:var(--line);color:var(--ink)}
+.soon{background:var(--acc);color:#fff}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px;background:var(--card);border:2px solid var(--line);border-radius:16px;margin:-40px 0 16px;position:relative}
+.tabs button{flex:1 0 auto;background:transparent;border:0;color:var(--soft);font-weight:600;padding:8px 14px;min-height:44px;border-radius:12px}
+.tabs button[aria-selected=true]{background:var(--acc);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--soft);font-weight:600}
+.bar{height:8px;border-radius:8px;background:var(--line);margin:10px 0 18px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .3s}
+.q{font-size:20px;font-weight:600;margin:0 0 16px;line-height:1.35}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;padding:12px 16px;background:transparent;color:var(--ink);border:2px solid var(--line);font-size:17px}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.no{background:var(--nobg);border-color:var(--no)}
+.opt:disabled{cursor:default;color:var(--ink)}
+.fb{margin-top:16px;padding:14px 16px;border-radius:14px}
+.fb.ok{background:var(--okbg)}.fb.no{background:var(--nobg)}.fb b{display:block;font-size:17px}
+.hint{margin-top:10px;color:var(--soft);font-size:15px}
+.score{text-align:center}.score .big{font-size:clamp(56px,16vw,84px);font-weight:800;color:var(--acc)}
+.list{list-style:none;padding:0;margin:14px 0 0}
+.list li{padding:10px 0;border-top:1px solid var(--line)}
+.list small{display:block;color:var(--soft)}
+textarea,input{width:100%;font:16px/1.4 Inter,sans-serif;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{resize:vertical;min-height:64px}
+.model{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--okbg)}
+.words{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px}
+.words div{padding:8px 0;border-bottom:1px solid var(--line)}
+.words .en{font-weight:600}
+.hidefi .fi{color:transparent;background:var(--line);border-radius:6px;cursor:pointer}
+.hidefi .fi.peek{color:var(--ink);background:transparent}
+.lead{color:var(--soft);margin:-4px 0 12px}
+.muted{color:var(--soft);font-size:14px}
+.empty{text-align:center;color:var(--soft);padding:28px 8px}
+.sync{font-size:13px;color:var(--soft);text-align:center;margin-top:20px}
+/* parents */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.tile{background:var(--bg);border-radius:14px;padding:12px 14px}
+.tile .big{font-size:34px;font-weight:800}
+.tile span{display:block;color:var(--soft);font-size:13px}
+.runs{display:grid;gap:6px;margin-top:8px}
+.run{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:14px}
+.run .track{height:14px;background:var(--line);border-radius:8px;overflow:hidden}
+.run .track i{display:block;height:100%;background:var(--acc)}
+.run .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.run .d{color:var(--soft);white-space:nowrap}
+.err{color:var(--no);font-weight:600;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
