@@ -1,6 +1,15 @@
 # Koeharjoitus
 
-Lasten koe-aluekuulustelut puhelimeen. Lapsi valitsee nimensä ja kokeen ja harjoittelee visalla, käännöksillä ja sanalistalla. Jokainen vastaus kirjataan Google Sheetsiin, ja vanhemmat näkevät kehityksen sivulta `parents.html`.
+Lasten koe-aluekuulustelut puhelimeen. Lapsi valitsee nimensä ja kokeen. Kokeen etusivulla on edistymismittari ja harjoitustilat:
+
+- **Opettele**: kortit kertausrytmillä (laatikot 0–5; hallussa = laatikko 3+, tallessa puhelimessa)
+- **Kirjoita**: lapsi kirjoittaa vastauksen, kirjainvertailu näyttää virheet, tekoäly antaa palautteen ja hyväksyy toisin muotoillut oikeat vastaukset
+- **Rakenna lause**: sanat oikeaan järjestykseen (kielikokeet)
+- **Kuuntele ja kirjoita**: puhesynteesi lausuu, lapsi kirjoittaa (kielikokeet, `lang`)
+- **Visa**: monivalinnat, väärät kysytään lopuksi uudelleen
+- **Sanalista** ja **Koealue**
+
+Väärin mennyt kohde palaa samalla kierroksella uudelleen. Jokainen vastaus kirjataan Google Sheetsiin, ja vanhemmat näkevät kehityksen sivulta `parents.html`.
 
 - Sovellus: `index.html` (lisää puhelimen kotinäytölle: Safari → Jaa → Lisää Koti-valikkoon)
 - Vanhemmille: `parents.html` (vaatii vanhempien avaimen)
@@ -19,6 +28,7 @@ Repo on julkinen GitHub Pagesia varten. Tänne tallennetaan vain sovellus ja kok
    ```json
    {
      "id": "<sama id>", "child": "unto", "subject": "Matematiikka", "title": "…", "date": "YYYY-MM-DD",
+     "lang": "en-GB",
      "translateTo": "englanniksi",
      "scope": ["Opettajan antama koealue rivi riviltä"],
      "quiz": [{"id": "q01", "q": "Kysymys", "a": ["OIKEA vastaus ensin", "väärä", "väärä", "väärä"], "explain": "Selitys", "hint": "Vihje"}],
@@ -28,11 +38,17 @@ Repo on julkinen GitHub Pagesia varten. Tänne tallennetaan vain sovellus ja kok
    ```
    - `quiz[].a`: oikea vastaus aina ensimmäisenä. Sovellus sekoittaa järjestyksen.
    - `id`:t pysyvät samoina, kun koetta muokataan, koska loki viittaa niihin.
-   - `translations`, `words` ja `translateTo` ovat valinnaisia; puuttuva välilehti piilotetaan.
+   - `translations`, `words` ja `translateTo` ovat valinnaisia; puuttuva tila piilotetaan.
+   - `lang` (esim. `sv-SE`, `en-GB`) vain kielikokeissa: avaa Kuuntele- ja Rakenna-tilat ja ääntämisnapit.
+   - `words[].items`: `[kohdekielellä, suomeksi]`. `translations[].en` on mallivastaus kohdekielellä (myös ruotsissa) tai muissa aineissa mallivastaus suomeksi.
 3. Uusi lapsi: lisää rivi tiedostoon `data/children.json`.
 
 ## Lokin rivit (Google Sheets, välilehti `log`)
 
 `ts, child, exam, session, kind, qid, correct, answer, score, total`
 
-`kind`: `open` (lapsi valittu), `quiz_start`, `quiz` (yksi vastaus), `quiz_end` (tulos), `translation` (lapsen oma arvio: 1 = osasi).
+`kind`: `open` (lapsi valittu), `quiz_start`, `quiz` (yksi vastaus), `quiz_end` (tulos), `card`, `write`, `build`, `listen` (harjoitustilat; `qid` = `w:<sana>` tai `t:<lauseen id>`), `ai` (tekoälypalaute, `correct` = hyväksyikö), `translation` (vanha).
+
+## Tekoälypalaute
+
+Apps Script kutsuu Clauden API:a (`feedback`-toiminto). Avain on Apps Scriptin skriptin ominaisuuksissa (`ANTHROPIC_API_KEY`, valinnainen `MODEL`). Päiväraja `AI_DAILY_LIMIT` (400 kutsua). Ilman avainta sovellus toimii, mutta palautetta ei tule.
