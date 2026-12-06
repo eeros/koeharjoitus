@@ -1,0 +1,765 @@
+{
+  "id": "2026-12-taavi-swedish-ch3",
+  "child": "taavi",
+  "subject": "Ruotsi",
+  "title": "Kpl 3: Vad är din hobby?",
+  "date": "2026-12-08",
+  "translateTo": "ruotsiksi",
+  "scope": [
+    "Kappale 3 kokonaan (s. 69–85)",
+    "Sanasto: tekstin Vad är din hobby? sanat (s. 75)",
+    "Teemasanasto: Hobbyer – harrastuksia (s. 70 ja 74)",
+    "Apuverbit: vill, ska, får, måste, kan (s. 82–85)",
+    "Teksti: Vad är din hobby? (s. 76)",
+    "Lisäharjoitukset: tehtävät 30–36 ja Kolla vad du kan (kappaleen lopputesti)",
+    "Lisäksi kappaleessa: verbin perusmuoto ja k-kirjaimen ääntäminen"
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "q": "Mitä on \"hiihtää\" ruotsiksi?",
+      "a": [
+        "åker skidor",
+        "åker skridskor",
+        "åker slalom",
+        "tränar friidrott"
+      ],
+      "explain": "åker skidor = hiihtää. skridskor = luistimet, slalom = laskettelu.",
+      "hint": "Sukset = skidor"
+    },
+    {
+      "id": "q02",
+      "q": "Mitä tarkoittaa \"åker skridskor\"?",
+      "a": [
+        "luistelee",
+        "laskettelee",
+        "hiihtää",
+        "lumilautailee"
+      ],
+      "explain": "åker skridskor = luistelee.",
+      "hint": "skridskor = luistimet"
+    },
+    {
+      "id": "q03",
+      "q": "Mitä on \"laskettelee\" ruotsiksi?",
+      "a": [
+        "åker slalom",
+        "åker snowboard",
+        "åker skidor",
+        "spelar innebandy"
+      ],
+      "explain": "åker slalom = laskettelee, åker snowboard = lumilautailee.",
+      "hint": "Pujottelu"
+    },
+    {
+      "id": "q04",
+      "q": "Mitä tarkoittaa \"spelar teater\"?",
+      "a": [
+        "näyttelee",
+        "soittaa pianoa",
+        "tanssii",
+        "laulaa"
+      ],
+      "explain": "spelar teater = näyttelee. Ruotsiksi teatteriakin \"pelataan\".",
+      "hint": "teater = teatteri"
+    },
+    {
+      "id": "q05",
+      "q": "Mitä on \"käy partiossa\" ruotsiksi?",
+      "a": [
+        "är med i scouterna",
+        "rider",
+        "tränar gymnastik",
+        "spelar innebandy"
+      ],
+      "explain": "är med i scouterna = käy partiossa, on partiolainen.",
+      "hint": "Partiolainen = scout"
+    },
+    {
+      "id": "q06",
+      "q": "Mitä tarkoittaa \"rider\"?",
+      "a": [
+        "ratsastaa",
+        "uida",
+        "tanssia",
+        "laulaa"
+      ],
+      "explain": "rida, rider = ratsastaa. simmar = uida, dansar = tanssia, sjunger = laulaa.",
+      "hint": "Hevonen"
+    },
+    {
+      "id": "q07",
+      "q": "Mitä on \"harrastaa yleisurheilua\" ruotsiksi?",
+      "a": [
+        "tränar friidrott",
+        "tränar gymnastik",
+        "spelar basket",
+        "åker slalom"
+      ],
+      "explain": "tränar friidrott = harrastaa yleisurheilua. tränar gymnastik = harrastaa voimistelua.",
+      "hint": "friidrott"
+    },
+    {
+      "id": "q08",
+      "q": "Mitä tarkoittaa \"Hur ofta tränar du?\"",
+      "a": [
+        "Kuinka usein sinä harjoittelet?",
+        "Missä joukkueessa sinä pelaat?",
+        "Miksi sinä tykkäät käsipallosta?",
+        "Mitä paikkaa sinä pelaat?"
+      ],
+      "explain": "hur ofta = kuinka usein, tränar = harjoittelee.",
+      "hint": "ofta = usein"
+    },
+    {
+      "id": "q09",
+      "q": "Mitä on \"kolme kertaa viikossa\" ruotsiksi?",
+      "a": [
+        "tre gånger i veckan",
+        "tre gånger på veckosluten",
+        "en gång i veckan",
+        "tre gånger i laget"
+      ],
+      "explain": "tre gånger = kolme kertaa, i veckan = viikossa.",
+      "hint": "viikossa = i veckan"
+    },
+    {
+      "id": "q10",
+      "q": "Mitä tarkoittaa \"på veckosluten\"?",
+      "a": [
+        "viikonloppuisin",
+        "viikossa",
+        "usein",
+        "yhdessä"
+      ],
+      "explain": "på veckosluten = viikonloppuisin. Tekstissä: På veckosluten har vi matcher.",
+      "hint": "veckoslut = viikonloppu"
+    },
+    {
+      "id": "q11",
+      "q": "Mitä on \"joukkuehenki\" ruotsiksi?",
+      "a": [
+        "en lagkänsla",
+        "ett lagspel",
+        "ett lag",
+        "ett försvar"
+      ],
+      "explain": "en lagkänsla = joukkuehenki. ett lagspel = joukkuepeli, ett lag = joukkue, ett försvar = puolustus.",
+      "hint": "känsla = tunne"
+    },
+    {
+      "id": "q12",
+      "q": "Mitä tarkoittaa \"en anfallare\"?",
+      "a": [
+        "hyökkääjä",
+        "pakki",
+        "puolustus",
+        "kaveri"
+      ],
+      "explain": "en anfallare = hyökkääjä, en back = pakki.",
+      "hint": "Liina on anfallare, koska hän tekee maaleja."
+    },
+    {
+      "id": "q13",
+      "q": "Mitä tarkoittaa \"gillar\"?",
+      "a": [
+        "pitää, tykätä",
+        "pelata",
+        "taistella",
+        "tehdä"
+      ],
+      "explain": "gilla, gillar = pitää, tykätä. Varför gillar du handboll? = Miksi tykkäät käsipallosta?",
+      "hint": "Varför gillar du handboll?"
+    },
+    {
+      "id": "q14",
+      "q": "Mitä tarkoittaa apuverbi \"vill\"?",
+      "a": [
+        "haluaa",
+        "aikoo",
+        "täytyy",
+        "saa"
+      ],
+      "explain": "vill = haluaa, ska = aikoo, måste = täytyy, får = saa, kan = osaa/voi.",
+      "hint": "Jimmy vill spela basket."
+    },
+    {
+      "id": "q15",
+      "q": "Käännä: \"Minun täytyy soittaa pianoa.\"",
+      "a": [
+        "Jag måste spela piano.",
+        "Jag ska spela piano.",
+        "Jag får spela piano.",
+        "Jag vill spela piano."
+      ],
+      "explain": "måste = täytyy.",
+      "hint": "täytyy = måste"
+    },
+    {
+      "id": "q16",
+      "q": "Käännä: \"Jessica aikoo uida.\"",
+      "a": [
+        "Jessica ska simma.",
+        "Jessica vill simma.",
+        "Jessica kan simma.",
+        "Jessica måste simma."
+      ],
+      "explain": "ska = aikoo.",
+      "hint": "aikoo = ska"
+    },
+    {
+      "id": "q17",
+      "q": "Mikä on oikein? (Jonna ei osaa laulaa.)",
+      "a": [
+        "Jonna kan inte sjunga.",
+        "Jonna inte kan sjunga.",
+        "Jonna kan sjunga inte.",
+        "Jonna kan inte sjunger."
+      ],
+      "explain": "inte tulee apuverbin jälkeen, ja toinen verbi on perusmuodossa: kan inte sjunga.",
+      "hint": "Kieltosana apuverbin perään"
+    },
+    {
+      "id": "q18",
+      "q": "Täydennä: \"Jimmy vill ___ basket.\"",
+      "a": [
+        "spela",
+        "spelar",
+        "spelat"
+      ],
+      "explain": "Apuverbin jälkeen toinen verbi on perusmuodossa, joka loppuu a-kirjaimeen: vill spela.",
+      "hint": "Perusmuoto loppuu a:han"
+    },
+    {
+      "id": "q19",
+      "q": "Mikä on verbin \"gör\" perusmuoto?",
+      "a": [
+        "göra",
+        "gör",
+        "görar"
+      ],
+      "explain": "göra, gör = tehdä. Sanastossa ensimmäinen muoto on perusmuoto.",
+      "hint": "Perusmuoto loppuu a:han"
+    },
+    {
+      "id": "q20",
+      "q": "Mikä on verbin \"har\" perusmuoto?",
+      "a": [
+        "ha",
+        "har",
+        "hara"
+      ],
+      "explain": "ha, har = olla, omistaa.",
+      "hint": "Hyvin lyhyt sana"
+    },
+    {
+      "id": "q21",
+      "q": "Missä sanassa alun k äännetään [tʃ] eli \"tš\"?",
+      "a": [
+        "kämpa",
+        "kul",
+        "kompisar",
+        "kan"
+      ],
+      "explain": "k äännetään [tʃ], kun sen jälkeen tulee e, i, y, ä tai ö. kämpa: k + ä. Muuten k äännetään [k].",
+      "hint": "Katso k:n jälkeistä kirjainta"
+    },
+    {
+      "id": "q22",
+      "q": "Tekstistä: Mitä Liina harrastaa?",
+      "a": [
+        "jääkiekkoa",
+        "käsipalloa",
+        "jalkapalloa",
+        "salibandyä"
+      ],
+      "explain": "Liina, du spelar ishockey. Lucas harrastaa käsipalloa (handboll).",
+      "hint": "ishockey"
+    },
+    {
+      "id": "q23",
+      "q": "Tekstistä: Missä joukkueessa Lucas pelaa?",
+      "a": [
+        "HIFK:ssa",
+        "EPS:ssä",
+        "tyttöjoukkueessa"
+      ],
+      "explain": "Jag spelar i HIFK. Liina pelaa EPS:ssä.",
+      "hint": "Helsinkiläinen seura"
+    },
+    {
+      "id": "q24",
+      "q": "Tekstistä: Miksi Liina pelaa poikajoukkueessa?",
+      "a": [
+        "Lähellä ei ole tyttöjoukkuetta.",
+        "Hän tykkää enemmän pojista.",
+        "Hänen kaverinsa pelaavat siellä.",
+        "Hän on pakki."
+      ],
+      "explain": "Det finns inte ett lag för flickor nära oss = Lähellämme ei ole joukkuetta tytöille.",
+      "hint": "det finns inte = ei ole"
+    },
+    {
+      "id": "q25",
+      "q": "Tekstistä: Mikä on Lucasin mielestä tärkeintä?",
+      "a": [
+        "joukkuepeli ja puolustus",
+        "maalit",
+        "voittaminen",
+        "harjoittelu"
+      ],
+      "explain": "Mål är kul, men lagspel och försvar är viktigast!",
+      "hint": "viktigast = tärkein"
+    },
+    {
+      "id": "q26",
+      "q": "Käännä: \"Minä luistelen tyttöjen kanssa.\"",
+      "a": [
+        "Jag åker skridskor med flickor.",
+        "Jag åker skidor med pojkar.",
+        "Jag dansar med flickor.",
+        "Jag åker slalom med flickor."
+      ],
+      "explain": "åker skridskor = luistelee, med flickor = tyttöjen kanssa.",
+      "hint": "luistimet = skridskor"
+    },
+    {
+      "id": "q27",
+      "q": "Käännä: \"Roni ei halua näytellä.\"",
+      "a": [
+        "Roni vill inte spela teater.",
+        "Roni inte vill spela teater.",
+        "Roni kan inte spela teater.",
+        "Roni vill spela inte teater."
+      ],
+      "explain": "haluaa = vill, ja inte tulee apuverbin jälkeen: vill inte spela.",
+      "hint": "haluaa = vill"
+    },
+    {
+      "id": "q28",
+      "q": "Käännä: \"Kiara saa laskettella.\"",
+      "a": [
+        "Kiara får åka slalom.",
+        "Kiara ska åka slalom.",
+        "Kiara får åker slalom.",
+        "Kiara måste åka skidor."
+      ],
+      "explain": "saa = får, ja toinen verbi perusmuodossa: åka.",
+      "hint": "saa = får"
+    },
+    {
+      "id": "q29",
+      "q": "Käännä: \"Niinan täytyy tehdä maaleja.\"",
+      "a": [
+        "Niina måste göra mål.",
+        "Niina måste gör mål.",
+        "Niina vill göra mål.",
+        "Niina kan göra mål."
+      ],
+      "explain": "täytyy = måste, tehdä = göra (perusmuoto).",
+      "hint": "tehdä = göra"
+    },
+    {
+      "id": "q30",
+      "q": "Mikä on ruotsiksi \"Kuinka usein sinä ratsastat?\"",
+      "a": [
+        "Hur ofta rider du?",
+        "Hur ofta simmar du?",
+        "I vilket lag rider du?",
+        "Varför rider du?"
+      ],
+      "explain": "hur ofta = kuinka usein, rider = ratsastaa.",
+      "hint": "ofta = usein"
+    }
+  ],
+  "translations": [
+    {
+      "id": "t01",
+      "fi": "Mikä sinun harrastuksesi on?",
+      "en": "Vad är din hobby?"
+    },
+    {
+      "id": "t02",
+      "fi": "Kuinka usein sinä harjoittelet?",
+      "en": "Hur ofta tränar du?"
+    },
+    {
+      "id": "t03",
+      "fi": "Minä harjoittelen kolme kertaa viikossa.",
+      "en": "Jag tränar tre gånger i veckan."
+    },
+    {
+      "id": "t04",
+      "fi": "Viikonloppuisin meillä on pelejä.",
+      "en": "På veckosluten har vi matcher."
+    },
+    {
+      "id": "t05",
+      "fi": "Missä joukkueessa sinä pelaat?",
+      "en": "I vilket lag spelar du?"
+    },
+    {
+      "id": "t06",
+      "fi": "Minulla on monta kaveria joukkueessa.",
+      "en": "Jag har många kompisar i laget."
+    },
+    {
+      "id": "t07",
+      "fi": "Minä en voi pelata tyttöjen kanssa.",
+      "en": "Jag kan inte spela med flickor."
+    },
+    {
+      "id": "t08",
+      "fi": "Minä olen hyökkääjä.",
+      "en": "Jag är anfallare."
+    },
+    {
+      "id": "t09",
+      "fi": "Jimmy haluaa pelata koripalloa.",
+      "en": "Jimmy vill spela basket."
+    },
+    {
+      "id": "t10",
+      "fi": "Me emme saa uida kesällä.",
+      "en": "Vi får inte simma på sommaren."
+    },
+    {
+      "id": "t11",
+      "fi": "Sonja osaa uida.",
+      "en": "Sonja kan simma."
+    },
+    {
+      "id": "t12",
+      "fi": "Nicke aikoo soittaa pianoa.",
+      "en": "Nicke ska spela piano."
+    },
+    {
+      "id": "t13",
+      "fi": "Tom ei osaa soittaa kitaraa.",
+      "en": "Tom kan inte spela gitarr."
+    },
+    {
+      "id": "t14",
+      "fi": "Minä olen pakki. Se on kivaa.",
+      "en": "Jag är back. Det är kul."
+    }
+  ],
+  "words": [
+    {
+      "title": "Teemasanat: harrastuksia",
+      "items": [
+        [
+          "Vad är din hobby?",
+          "Mikä sinun harrastuksesi on?"
+        ],
+        [
+          "spelar fotboll",
+          "pelaa jalkapalloa"
+        ],
+        [
+          "spelar basket",
+          "pelaa koripalloa"
+        ],
+        [
+          "spelar innebandy",
+          "pelaa salibandyä"
+        ],
+        [
+          "spelar teater",
+          "näyttelee"
+        ],
+        [
+          "spelar gitarr",
+          "soittaa kitaraa"
+        ],
+        [
+          "spelar piano",
+          "soittaa pianoa"
+        ],
+        [
+          "är med i scouterna",
+          "käy partiossa"
+        ],
+        [
+          "rider",
+          "ratsastaa"
+        ],
+        [
+          "simmar",
+          "ui"
+        ],
+        [
+          "sjunger",
+          "laulaa"
+        ],
+        [
+          "dansar",
+          "tanssii"
+        ],
+        [
+          "åker skidor",
+          "hiihtää"
+        ],
+        [
+          "åker skridskor",
+          "luistelee"
+        ],
+        [
+          "åker snowboard",
+          "lumilautailee"
+        ],
+        [
+          "åker slalom",
+          "laskettelee"
+        ],
+        [
+          "tränar gymnastik",
+          "harrastaa voimistelua"
+        ],
+        [
+          "tränar friidrott",
+          "harrastaa yleisurheilua"
+        ]
+      ]
+    },
+    {
+      "title": "Tekstin sanat",
+      "items": [
+        [
+          "en hobby",
+          "harrastus"
+        ],
+        [
+          "prata om",
+          "puhua jostakin"
+        ],
+        [
+          "ishockey",
+          "jääkiekko"
+        ],
+        [
+          "hur ofta?",
+          "kuinka usein?"
+        ],
+        [
+          "tre gånger",
+          "kolme kertaa"
+        ],
+        [
+          "en gång",
+          "kerta"
+        ],
+        [
+          "i veckan",
+          "viikossa"
+        ],
+        [
+          "på veckosluten",
+          "viikonloppuisin"
+        ],
+        [
+          "matcher",
+          "pelejä, otteluita"
+        ],
+        [
+          "handboll",
+          "käsipallo"
+        ],
+        [
+          "ett lag",
+          "joukkue"
+        ],
+        [
+          "Och du då?",
+          "Entä sinä?"
+        ],
+        [
+          "ett pojklag",
+          "poikajoukkue"
+        ],
+        [
+          "varför?",
+          "miksi?"
+        ],
+        [
+          "en pojke",
+          "poika"
+        ],
+        [
+          "en flicka",
+          "tyttö"
+        ],
+        [
+          "jag kan inte",
+          "minä en voi"
+        ],
+        [
+          "det finns inte",
+          "ei ole (olemassa)"
+        ],
+        [
+          "nära oss",
+          "lähellä meitä"
+        ],
+        [
+          "jättebra",
+          "tosi hyvä"
+        ],
+        [
+          "en lagkänsla",
+          "joukkuehenki"
+        ],
+        [
+          "många kompisar",
+          "monta kaveria"
+        ],
+        [
+          "i laget",
+          "joukkueessa"
+        ],
+        [
+          "mitt lag",
+          "minun joukkueeni"
+        ],
+        [
+          "tillsammans",
+          "yhdessä"
+        ],
+        [
+          "vilken position?",
+          "mitä paikkaa?"
+        ],
+        [
+          "en anfallare",
+          "hyökkääjä"
+        ],
+        [
+          "en back",
+          "pakki"
+        ],
+        [
+          "det är roligt",
+          "se on hauskaa"
+        ],
+        [
+          "för",
+          "sillä"
+        ],
+        [
+          "ofta",
+          "usein"
+        ],
+        [
+          "mål",
+          "maaleja"
+        ],
+        [
+          "kul",
+          "kiva"
+        ],
+        [
+          "men",
+          "mutta"
+        ],
+        [
+          "ett lagspel",
+          "joukkuepeli"
+        ],
+        [
+          "ett försvar",
+          "puolustus"
+        ],
+        [
+          "viktigast",
+          "tärkein"
+        ]
+      ]
+    },
+    {
+      "title": "Verbit: perusmuoto ja preesens",
+      "items": [
+        [
+          "spela, spelar",
+          "pelata, soittaa"
+        ],
+        [
+          "vara, är",
+          "olla"
+        ],
+        [
+          "rida, rider",
+          "ratsastaa"
+        ],
+        [
+          "simma, simmar",
+          "uida"
+        ],
+        [
+          "sjunga, sjunger",
+          "laulaa"
+        ],
+        [
+          "dansa, dansar",
+          "tanssia"
+        ],
+        [
+          "åka, åker",
+          "mennä, matkustaa"
+        ],
+        [
+          "träna, tränar",
+          "harrastaa, harjoitella"
+        ],
+        [
+          "prata, pratar",
+          "puhua"
+        ],
+        [
+          "ha, har",
+          "olla, omistaa"
+        ],
+        [
+          "gilla, gillar",
+          "pitää, tykätä"
+        ],
+        [
+          "kämpa, kämpar",
+          "taistella, tsempata"
+        ],
+        [
+          "göra, gör",
+          "tehdä"
+        ]
+      ]
+    },
+    {
+      "title": "Apuverbit (toinen verbi perusmuotoon)",
+      "items": [
+        [
+          "vill",
+          "haluaa"
+        ],
+        [
+          "ska",
+          "aikoo"
+        ],
+        [
+          "får",
+          "saa"
+        ],
+        [
+          "måste",
+          "täytyy"
+        ],
+        [
+          "kan",
+          "osaa, voi"
+        ],
+        [
+          "Jonna kan inte sjunga.",
+          "Jonna ei osaa laulaa. (inte apuverbin jälkeen)"
+        ]
+      ]
+    }
+  ]
+}
