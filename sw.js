@@ -1,5 +1,5 @@
 // Koeharjoitus service worker: sovelluksen runko välimuistiin, data aina ensin verkosta.
-const CACHE = "kh-v1";
+const CACHE = "kh-v2";
 const SHELL = ["./", "index.html", "parents.html", "assets/style.css", "assets/common.js", "assets/app.js",
   "assets/parents.js", "assets/config.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });

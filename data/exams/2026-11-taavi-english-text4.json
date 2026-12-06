@@ -4,6 +4,7 @@
   "subject": "Englanti",
   "title": "Text 4: Find Lakshmi!",
   "date": "2026-11-30",
+  "lang": "en-GB",
   "translateTo": "englanniksi",
   "scope": [
     "Tekstikirja s. 32: Here we go! -kuvasanasto, ajanmääreet (opettele ulkoa)",
@@ -13,37 +14,419 @@
     "Tehtäväkirja s. 52: prepositioiden käyttö"
   ],
   "quiz": [
-    {"id": "q01", "q": "Mitä on \"toissapäivänä\" englanniksi?", "a": ["the day before yesterday", "the day after tomorrow", "yesterday", "last week"], "explain": "before = ennen, eli eilistä edeltävä päivä.", "hint": "Etsi vaihtoehto, jossa on yesterday."},
-    {"id": "q02", "q": "Mitä tarkoittaa \"the day after tomorrow\"?", "a": ["ylihuomenna", "huomenna", "toissapäivänä", "ensi vuonna"], "explain": "after = jälkeen, eli huomisen jälkeinen päivä.", "hint": "after = jälkeen"},
-    {"id": "q03", "q": "Mitä on \"viime kuussa\" englanniksi?", "a": ["last month", "next month", "this month", "last week"], "explain": "last = viime, month = kuukausi.", "hint": "month = kuukausi"},
-    {"id": "q04", "q": "Mitä tarkoittaa \"once a year\"?", "a": ["kerran vuodessa", "tällä viikolla", "ensi vuonna", "joka päivä"], "explain": "once = kerran, a year = vuodessa.", "hint": "once = kerran"},
-    {"id": "q05", "q": "Mitä on \"tällä viikolla\" englanniksi?", "a": ["this week", "last week", "next week", "once a week"], "explain": "this week = tällä viikolla. last week = viime viikolla.", "hint": "this = tämä"},
-    {"id": "q06", "q": "Käännä: \"Eilen he saapuivat Pondicherryyn.\"", "a": ["Yesterday they arrived in Pondicherry.", "Tomorrow they arrived in Pondicherry.", "Today they arrived in Pondicherry.", "Last month they arrived in Pondicherry."], "explain": "eilen = yesterday.", "hint": "Mikä sana tarkoittaa eilen?"},
-    {"id": "q07", "q": "Täydennä: \"They travelled from China ___ Nepal ___ India.\" (Kiinasta Nepalin läpi Intiaan)", "a": ["through … to", "to … through", "along … into", "past … from"], "explain": "through = läpi, to = jonnekin.", "hint": "läpi = through"},
-    {"id": "q08", "q": "Apina kiipeää ylös. \"I'm climbing ___ the tree.\"", "a": ["up", "down", "over", "into"], "explain": "up = ylös, down = alas.", "hint": "ylös = ?"},
-    {"id": "q09", "q": "Mitä on \"koulun ohi\" englanniksi?", "a": ["past the school", "along the school", "across the school", "through the school"], "explain": "past = ohi. Tarinassa: past the temple.", "hint": "ohi = ?"},
-    {"id": "q10", "q": "Käärme menee koriin sisään. \"I'm going ___ the basket.\"", "a": ["into", "around", "from", "under"], "explain": "into = jonnekin sisään. into the car = autoon.", "hint": "sisään = ?"},
-    {"id": "q11", "q": "Mitä on \"kadun yli\" englanniksi?", "a": ["across the street", "along the street", "around the street", "down the street"], "explain": "across = yli, poikki. along = pitkin (kadun suuntaisesti).", "hint": "poikki = ?"},
-    {"id": "q12", "q": "Mitä on \"tietä pitkin\" englanniksi?", "a": ["along the road", "across the road", "over the road", "past the road"], "explain": "along = pitkin.", "hint": "pitkin = ?"},
-    {"id": "q13", "q": "Mikä on oikein? \"Diwali is ___ October or November.\"", "a": ["in", "on", "at", "to"], "explain": "in + kuukausi, vuodenaika tai vuosi: in October, in autumn, in 2020.", "hint": "in October = lokakuussa"},
-    {"id": "q14", "q": "Mikä on oikein? \"___ Tuesday\" (tiistaina)", "a": ["on", "in", "at", "to"], "explain": "on + viikonpäivä: on Tuesday.", "hint": "Viikonpäivä"},
-    {"id": "q15", "q": "Mikä on oikein? \"___ five o'clock\" (viideltä)", "a": ["at", "in", "on", "to"], "explain": "at + kellonaika: at five o'clock. Myös at night = yöllä.", "hint": "Kellonaika"},
-    {"id": "q16", "q": "Mitä on \"temppelin edessä\" englanniksi?", "a": ["in front of the temple", "behind the temple", "next to the temple", "opposite the temple"], "explain": "in front of = edessä, behind = takana, next to = vieressä, opposite = vastapäätä.", "hint": "edessä = ?"},
-    {"id": "q17", "q": "Tarina: Kuka tai mikä Lakshmi lopulta oli?", "a": ["temppelinorsu", "tyttö New Delhistä", "Coco'n serkku", "patsas"], "explain": "Lakshmi oli temppelinorsu Pondicherryssä (a temple elephant). Free Lakshmi! -juliste paljasti sen.", "hint": "Muista juliste."},
-    {"id": "q18", "q": "Tarina: Miksi Lakshmi oli surullinen?", "a": ["Sillä oli koti-ikävä.", "Sillä oli nälkä.", "Se oli sairas.", "Se oli eksynyt."], "explain": "She was homesick: pää ja korvat alhaalla eikä kärsä liikkunut.", "hint": "homesick"}
+    {
+      "id": "q01",
+      "q": "Mitä on \"toissapäivänä\" englanniksi?",
+      "a": [
+        "the day before yesterday",
+        "the day after tomorrow",
+        "yesterday",
+        "last week"
+      ],
+      "explain": "before = ennen, eli eilistä edeltävä päivä.",
+      "hint": "Etsi vaihtoehto, jossa on yesterday."
+    },
+    {
+      "id": "q02",
+      "q": "Mitä tarkoittaa \"the day after tomorrow\"?",
+      "a": [
+        "ylihuomenna",
+        "huomenna",
+        "toissapäivänä",
+        "ensi vuonna"
+      ],
+      "explain": "after = jälkeen, eli huomisen jälkeinen päivä.",
+      "hint": "after = jälkeen"
+    },
+    {
+      "id": "q03",
+      "q": "Mitä on \"viime kuussa\" englanniksi?",
+      "a": [
+        "last month",
+        "next month",
+        "this month",
+        "last week"
+      ],
+      "explain": "last = viime, month = kuukausi.",
+      "hint": "month = kuukausi"
+    },
+    {
+      "id": "q04",
+      "q": "Mitä tarkoittaa \"once a year\"?",
+      "a": [
+        "kerran vuodessa",
+        "tällä viikolla",
+        "ensi vuonna",
+        "joka päivä"
+      ],
+      "explain": "once = kerran, a year = vuodessa.",
+      "hint": "once = kerran"
+    },
+    {
+      "id": "q05",
+      "q": "Mitä on \"tällä viikolla\" englanniksi?",
+      "a": [
+        "this week",
+        "last week",
+        "next week",
+        "once a week"
+      ],
+      "explain": "this week = tällä viikolla. last week = viime viikolla.",
+      "hint": "this = tämä"
+    },
+    {
+      "id": "q06",
+      "q": "Käännä: \"Eilen he saapuivat Pondicherryyn.\"",
+      "a": [
+        "Yesterday they arrived in Pondicherry.",
+        "Tomorrow they arrived in Pondicherry.",
+        "Today they arrived in Pondicherry.",
+        "Last month they arrived in Pondicherry."
+      ],
+      "explain": "eilen = yesterday.",
+      "hint": "Mikä sana tarkoittaa eilen?"
+    },
+    {
+      "id": "q07",
+      "q": "Täydennä: \"They travelled from China ___ Nepal ___ India.\" (Kiinasta Nepalin läpi Intiaan)",
+      "a": [
+        "through … to",
+        "to … through",
+        "along … into",
+        "past … from"
+      ],
+      "explain": "through = läpi, to = jonnekin.",
+      "hint": "läpi = through"
+    },
+    {
+      "id": "q08",
+      "q": "Apina kiipeää ylös. \"I'm climbing ___ the tree.\"",
+      "a": [
+        "up",
+        "down",
+        "over",
+        "into"
+      ],
+      "explain": "up = ylös, down = alas.",
+      "hint": "ylös = ?"
+    },
+    {
+      "id": "q09",
+      "q": "Mitä on \"koulun ohi\" englanniksi?",
+      "a": [
+        "past the school",
+        "along the school",
+        "across the school",
+        "through the school"
+      ],
+      "explain": "past = ohi. Tarinassa: past the temple.",
+      "hint": "ohi = ?"
+    },
+    {
+      "id": "q10",
+      "q": "Käärme menee koriin sisään. \"I'm going ___ the basket.\"",
+      "a": [
+        "into",
+        "around",
+        "from",
+        "under"
+      ],
+      "explain": "into = jonnekin sisään. into the car = autoon.",
+      "hint": "sisään = ?"
+    },
+    {
+      "id": "q11",
+      "q": "Mitä on \"kadun yli\" englanniksi?",
+      "a": [
+        "across the street",
+        "along the street",
+        "around the street",
+        "down the street"
+      ],
+      "explain": "across = yli, poikki. along = pitkin (kadun suuntaisesti).",
+      "hint": "poikki = ?"
+    },
+    {
+      "id": "q12",
+      "q": "Mitä on \"tietä pitkin\" englanniksi?",
+      "a": [
+        "along the road",
+        "across the road",
+        "over the road",
+        "past the road"
+      ],
+      "explain": "along = pitkin.",
+      "hint": "pitkin = ?"
+    },
+    {
+      "id": "q13",
+      "q": "Mikä on oikein? \"Diwali is ___ October or November.\"",
+      "a": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "explain": "in + kuukausi, vuodenaika tai vuosi: in October, in autumn, in 2020.",
+      "hint": "in October = lokakuussa"
+    },
+    {
+      "id": "q14",
+      "q": "Mikä on oikein? \"___ Tuesday\" (tiistaina)",
+      "a": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "explain": "on + viikonpäivä: on Tuesday.",
+      "hint": "Viikonpäivä"
+    },
+    {
+      "id": "q15",
+      "q": "Mikä on oikein? \"___ five o'clock\" (viideltä)",
+      "a": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "explain": "at + kellonaika: at five o'clock. Myös at night = yöllä.",
+      "hint": "Kellonaika"
+    },
+    {
+      "id": "q16",
+      "q": "Mitä on \"temppelin edessä\" englanniksi?",
+      "a": [
+        "in front of the temple",
+        "behind the temple",
+        "next to the temple",
+        "opposite the temple"
+      ],
+      "explain": "in front of = edessä, behind = takana, next to = vieressä, opposite = vastapäätä.",
+      "hint": "edessä = ?"
+    },
+    {
+      "id": "q17",
+      "q": "Tarina: Kuka tai mikä Lakshmi lopulta oli?",
+      "a": [
+        "temppelinorsu",
+        "tyttö New Delhistä",
+        "Coco'n serkku",
+        "patsas"
+      ],
+      "explain": "Lakshmi oli temppelinorsu Pondicherryssä (a temple elephant). Free Lakshmi! -juliste paljasti sen.",
+      "hint": "Muista juliste."
+    },
+    {
+      "id": "q18",
+      "q": "Tarina: Miksi Lakshmi oli surullinen?",
+      "a": [
+        "Sillä oli koti-ikävä.",
+        "Sillä oli nälkä.",
+        "Se oli sairas.",
+        "Se oli eksynyt."
+      ],
+      "explain": "She was homesick: pää ja korvat alhaalla eikä kärsä liikkunut.",
+      "hint": "homesick"
+    }
   ],
   "translations": [
-    {"id": "t01", "fi": "Viime viikolla he matkustivat Kiinasta Nepalin läpi Intiaan.", "en": "Last week they travelled from China through Nepal to India."},
-    {"id": "t02", "fi": "Toissapäivänä he yöpyivät New Delhissä, Intian pääkaupungissa.", "en": "The day before yesterday they stayed in New Delhi, the capital of India."},
-    {"id": "t03", "fi": "Tänään heidän täytyy löytää Lakshmi.", "en": "Today they have to find Lakshmi."},
-    {"id": "t04", "fi": "Tällä viikolla me juhlimme Diwalia.", "en": "This week we celebrate Diwali."},
-    {"id": "t05", "fi": "He kävelivät satojen ihmisten ohi pitkin vilkkaita katuja.", "en": "They walked past hundreds of people along busy streets."},
-    {"id": "t06", "fi": "He juoksivat pitkin katua, siltojen yli ja maaseudulle.", "en": "They ran along the street, over bridges and into the countryside."}
+    {
+      "id": "t01",
+      "fi": "Viime viikolla he matkustivat Kiinasta Nepalin läpi Intiaan.",
+      "en": "Last week they travelled from China through Nepal to India."
+    },
+    {
+      "id": "t02",
+      "fi": "Toissapäivänä he yöpyivät New Delhissä, Intian pääkaupungissa.",
+      "en": "The day before yesterday they stayed in New Delhi, the capital of India."
+    },
+    {
+      "id": "t03",
+      "fi": "Tänään heidän täytyy löytää Lakshmi.",
+      "en": "Today they have to find Lakshmi."
+    },
+    {
+      "id": "t04",
+      "fi": "Tällä viikolla me juhlimme Diwalia.",
+      "en": "This week we celebrate Diwali."
+    },
+    {
+      "id": "t05",
+      "fi": "He kävelivät satojen ihmisten ohi pitkin vilkkaita katuja.",
+      "en": "They walked past hundreds of people along busy streets."
+    },
+    {
+      "id": "t06",
+      "fi": "He juoksivat pitkin katua, siltojen yli ja maaseudulle.",
+      "en": "They ran along the street, over bridges and into the countryside."
+    }
   ],
   "words": [
-    {"title": "Ajanmääreet (s. 32)", "items": [["today", "tänään"], ["yesterday", "eilen"], ["the day before yesterday", "toissapäivänä"], ["tomorrow", "huomenna"], ["the day after tomorrow", "ylihuomenna"], ["last month", "viime kuussa"], ["next year", "ensi vuonna"], ["this week", "tällä viikolla"], ["once a year", "kerran vuodessa"]]},
-    {"title": "Prepositiot: suunta", "items": [["from", "jostakin"], ["to", "jonnekin"], ["into", "jonnekin (sisään)"], ["around", "ympäri"], ["under", "ali, alle"], ["over", "yli, ylle"], ["across", "yli, poikki"], ["along", "pitkin"], ["past", "ohi"], ["up", "ylös"], ["down", "alas"], ["through", "läpi"]]},
-    {"title": "Prepositiot: paikka", "items": [["in", "sisällä"], ["on", "päällä"], ["under", "alla"], ["behind", "takana"], ["between", "välissä"], ["in front of", "edessä"], ["opposite", "vastapäätä"], ["next to", "vieressä"]]},
-    {"title": "Prepositiot: aika", "items": [["at five o'clock", "viideltä"], ["in the morning", "aamulla"], ["at night", "yöllä"], ["on Tuesday", "tiistaina"], ["in October", "lokakuussa"], ["in (the) autumn", "syksyllä"], ["in 2020", "vuonna 2020"]]}
+    {
+      "title": "Ajanmääreet (s. 32)",
+      "items": [
+        [
+          "today",
+          "tänään"
+        ],
+        [
+          "yesterday",
+          "eilen"
+        ],
+        [
+          "the day before yesterday",
+          "toissapäivänä"
+        ],
+        [
+          "tomorrow",
+          "huomenna"
+        ],
+        [
+          "the day after tomorrow",
+          "ylihuomenna"
+        ],
+        [
+          "last month",
+          "viime kuussa"
+        ],
+        [
+          "next year",
+          "ensi vuonna"
+        ],
+        [
+          "this week",
+          "tällä viikolla"
+        ],
+        [
+          "once a year",
+          "kerran vuodessa"
+        ]
+      ]
+    },
+    {
+      "title": "Prepositiot: suunta",
+      "items": [
+        [
+          "from",
+          "jostakin"
+        ],
+        [
+          "to",
+          "jonnekin"
+        ],
+        [
+          "into",
+          "jonnekin (sisään)"
+        ],
+        [
+          "around",
+          "ympäri"
+        ],
+        [
+          "under",
+          "ali, alle"
+        ],
+        [
+          "over",
+          "yli, ylle"
+        ],
+        [
+          "across",
+          "yli, poikki"
+        ],
+        [
+          "along",
+          "pitkin"
+        ],
+        [
+          "past",
+          "ohi"
+        ],
+        [
+          "up",
+          "ylös"
+        ],
+        [
+          "down",
+          "alas"
+        ],
+        [
+          "through",
+          "läpi"
+        ]
+      ]
+    },
+    {
+      "title": "Prepositiot: paikka",
+      "items": [
+        [
+          "in",
+          "sisällä"
+        ],
+        [
+          "on",
+          "päällä"
+        ],
+        [
+          "under",
+          "alla"
+        ],
+        [
+          "behind",
+          "takana"
+        ],
+        [
+          "between",
+          "välissä"
+        ],
+        [
+          "in front of",
+          "edessä"
+        ],
+        [
+          "opposite",
+          "vastapäätä"
+        ],
+        [
+          "next to",
+          "vieressä"
+        ]
+      ]
+    },
+    {
+      "title": "Prepositiot: aika",
+      "items": [
+        [
+          "at five o'clock",
+          "viideltä"
+        ],
+        [
+          "in the morning",
+          "aamulla"
+        ],
+        [
+          "at night",
+          "yöllä"
+        ],
+        [
+          "on Tuesday",
+          "tiistaina"
+        ],
+        [
+          "in October",
+          "lokakuussa"
+        ],
+        [
+          "in (the) autumn",
+          "syksyllä"
+        ],
+        [
+          "in 2020",
+          "vuonna 2020"
+        ]
+      ]
+    }
   ]
 }

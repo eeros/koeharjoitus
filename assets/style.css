@@ -84,3 +84,29 @@ textarea{resize:vertical;min-height:64px}
 .run .d{color:var(--soft);white-space:nowrap}
 .err{color:var(--no);font-weight:600;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+/* harjoitustilat */
+.meter{display:flex;align-items:center;gap:14px}
+.meter .big{font-size:clamp(44px,13vw,64px);font-weight:800;color:var(--acc);line-height:1}
+.meter b{display:block;font-size:18px}.meter span{display:block}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-top:14px}
+.mode{text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:14px 16px}
+.mode:hover{border-color:var(--acc)}
+.mode b{display:block;font:800 20px/1.15 "Baloo 2",sans-serif}.mode span{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.prompt{font-size:24px;margin:0 0 14px}
+.answer{display:block;font:800 26px/1.2 "Baloo 2",sans-serif;color:var(--acc);margin:6px 0}
+.fb>span{display:block;margin-top:4px}
+.diff{font-size:20px;font-weight:600;letter-spacing:.02em;overflow-wrap:anywhere}
+ins{background:var(--okbg);color:var(--ok);text-decoration:underline;text-decoration-thickness:2px;border-radius:3px;padding:0 1px}
+del{background:var(--nobg);color:var(--no);border-radius:3px;padding:0 1px}
+.legend{font-size:13px}
+.aibox{margin-top:12px;padding:12px 14px;border-radius:14px;border:2px dashed var(--acc);background:var(--card)}
+.aibox b{display:block;color:var(--acc)}
+.ai{margin:10px 0 0}
+.line{min-height:56px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px;border:2px dashed var(--line);border-radius:14px;margin-bottom:12px}
+.bag{display:flex;flex-wrap:wrap;gap:8px}
+.tok{min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;font-weight:600}
+.tok.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.tok:disabled{opacity:1}
+.spk{background:transparent;border:0;min-height:32px;padding:0 6px 0 0;font-size:16px;cursor:pointer}
+.got{color:var(--ok);font-weight:800}
+.say{white-space:nowrap}

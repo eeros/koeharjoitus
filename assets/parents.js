@@ -67,28 +67,41 @@ function childSection(child, exams, rows, examData, first) {
   </section>`;
 }
 
+const MODE_FI = {card: "Opettele", write: "Kirjoita", build: "Rakenna", listen: "Kuuntele", quiz: "Visa", translation: "Käännökset"};
+function itemText(ex, id) {
+  if (!ex) return id;
+  if (id.startsWith("w:")) { for (const g of ex.words || []) for (const [a, b] of g.items) if ("w:" + a === id) return a + " = " + b; }
+  if (id.startsWith("t:")) { const t = (ex.translations || []).find(x => "t:" + x.id === id); if (t) return t.fi + " → " + t.en; }
+  const q = (ex.quiz || []).find(x => x.id === id); if (q) return q.q;
+  const t = (ex.translations || []).find(x => x.id === id); if (t) return t.fi;
+  return id;
+}
 function examBlock(meta, rows, ex) {
   const ends = rows.filter(r => r.kind === "quiz_end").slice(-12);
-  const qtext = id => { const q = ex && ex.quiz.find(x => x.id === id); return q ? q.q : id; };
-  const ans = {}; rows.filter(r => r.kind === "quiz").forEach(r => { const a = ans[r.qid] || (ans[r.qid] = {n: 0, wrong: 0, last: 0}); a.n++; if (+r.correct !== 1) a.wrong++; a.last = +r.correct; });
-  const weak = Object.entries(ans).filter(([, a]) => a.wrong > 0).sort((x, y) => y[1].wrong / y[1].n - x[1].wrong / x[1].n || y[1].wrong - x[1].wrong).slice(0, 6);
-  const tr = {}; rows.filter(r => r.kind === "translation").forEach(r => tr[r.qid] = r);
+  const practice = rows.filter(r => ["card", "write", "build", "listen", "quiz", "translation"].includes(r.kind) && r.qid);
+  const ans = {}; practice.forEach(r => { const a = ans[r.qid] || (ans[r.qid] = {n: 0, wrong: 0, hist: []}); a.n++; if (+r.correct !== 1) a.wrong++; a.hist.push(+r.correct === 1); });
+  const nItems = ex ? (ex.words || []).reduce((n, g) => n + g.items.length, 0) + (ex.translations || []).length : 0;
+  const learned = Object.entries(ans).filter(([id, a]) => /^[wt]:/.test(id) && a.hist.length >= 2 && a.hist.slice(-2).every(Boolean)).length;
+  const weak = Object.entries(ans).filter(([, a]) => a.wrong > 0 && !(a.hist.length >= 2 && a.hist.slice(-2).every(Boolean)))
+    .sort((x, y) => y[1].wrong - x[1].wrong || y[1].wrong / y[1].n - x[1].wrong / x[1].n).slice(0, 8);
+  const modes = {}; practice.forEach(r => modes[r.kind] = (modes[r.kind] || 0) + 1);
+  const aiRows = rows.filter(r => r.kind === "ai");
   const future = parseDate(meta.date) >= new Date(new Date().setHours(0, 0, 0, 0));
   return `<div style="margin-top:22px;padding-top:16px;border-top:2px solid var(--line)">
     <span class="chip ${future ? "soon" : ""}">${esc(meta.subject)}</span>
     <h3 style="margin:6px 0 2px">${esc(meta.title)}</h3>
     <p class="muted" style="margin:0 0 8px">Koe ${esc(future ? relDay(meta.date) : fiDate(meta.date))}</p>
-    ${!rows.length ? '<p class="muted">Ei harjoittelua vielä.</p>' : ""}
-    ${ends.length ? `<p style="margin:10px 0 0;font-weight:600">Visojen tulokset</p><div class="runs">${ends.map(r => {
+    ${!rows.length ? '<p class="muted">Ei harjoittelua vielä.</p>' : `
+    ${nItems ? `<p style="margin:10px 0 4px;font-weight:600">Opitut sanat ja lauseet: ${learned}/${nItems}</p>
+      <div class="run" style="grid-template-columns:minmax(0,1fr) 3.2em"><span class="track"><i style="width:${Math.round(learned / nItems * 100)}%"></i></span><span class="n">${Math.round(learned / nItems * 100)} %</span></div>
+      <p class="muted" style="margin:2px 0 0">Opittu = kaksi viimeisintä vastausta oikein.</p>` : ""}
+    ${Object.keys(modes).length ? `<p class="muted" style="margin:8px 0 0">Harjoituksia: ${Object.entries(modes).map(([k, v]) => esc(MODE_FI[k] || k) + " " + v).join(" · ")}${aiRows.length ? ` · tekoälypalautteita ${aiRows.length}` : ""}</p>` : ""}`}
+    ${ends.length ? `<p style="margin:14px 0 0;font-weight:600">Visojen tulokset</p><div class="runs">${ends.map(r => {
       const p = r.total ? Math.round(r.score / r.total * 100) : 0;
       return `<div class="run"><span class="d">${esc(when(r.ts).replace(" klo ", " "))}</span><span class="track" title="${p} %"><i style="width:${p}%"></i></span><span class="n">${+r.score}/${+r.total}</span></div>${r.answer === "vain väärät" ? '<p class="muted" style="margin:-4px 0 4px 6.2em">Uusinta vain vääristä</p>' : ""}`;
     }).join("")}</div>` : ""}
-    ${weak.length ? `<p style="margin:16px 0 0;font-weight:600">Eniten virheitä</p><ul class="list">${weak.map(([id, a]) =>
-      `<li>${esc(qtext(id))}<small><span class="err">${a.wrong}/${a.n} väärin</span> · ${a.last === 1 ? "viimeksi oikein" : "viimeksi väärin"}</small></li>`).join("")}</ul>` : ""}
-    ${Object.keys(tr).length ? `<p style="margin:16px 0 0;font-weight:600">Käännökset (viimeisin arvio)</p><ul class="list">${Object.values(tr).map(r => {
-      const t = ex && ex.translations.find(x => x.id === r.qid);
-      return `<li>${esc(t ? t.fi : r.qid)}<small>${+r.correct === 1 ? "Osasi" : "Harjoittelee vielä"}${r.answer ? " · vastasi: " + esc(r.answer) : ""}</small></li>`;
-    }).join("")}</ul>` : ""}
+    ${weak.length ? `<p style="margin:16px 0 0;font-weight:600">Vielä harjoiteltavaa</p><ul class="list">${weak.map(([id, a]) =>
+      `<li>${esc(itemText(ex, id))}<small><span class="err">${a.wrong}/${a.n} väärin</span> · ${a.hist[a.hist.length - 1] ? "viimeksi oikein" : "viimeksi väärin"}</small></li>`).join("")}</ul>` : ""}
   </div>`;
 }
 
@@ -100,6 +113,7 @@ function demoRows() {
     ["q01", "q02", "q13"].forEach(q => rows.push({ts, child: "taavi", exam: ex, kind: "quiz", qid: q, correct: 1}));
     rows.push({ts, child: "taavi", exam: ex, kind: "quiz_end", score: s, total: t, answer: t === 6 ? "vain väärät" : "kaikki"});
   });
+  ["w:åker skidor", "w:en lagkänsla", "t:t03"].forEach((q, i) => [0, 1, 1].forEach(c => rows.push({ts: new Date(Date.now() - 5e6).toISOString(), child: "taavi", exam: "2026-12-taavi-swedish-ch3", kind: ["card", "write", "build"][i], qid: q, correct: i === 1 ? 0 : c})));
   rows.push({ts: new Date(Date.now() - 36e5).toISOString(), child: "taavi", exam: ex, kind: "translation", qid: "t01", correct: 1, answer: "Last week they travelled from China through Nepal to India."});
   rows.push({ts: new Date(Date.now() - 35e5).toISOString(), child: "taavi", exam: ex, kind: "translation", qid: "t05", correct: 0, answer: "They walked along hundreds of people past busy streets."});
   return rows;

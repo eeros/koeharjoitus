@@ -49,5 +49,34 @@ const KH = (() => {
   });
   setTimeout(flush, 2000);
 
-  return {esc, store, json, today, parseDate, fiDate, relDay, lamps, log, flush};
+  // Tekoälypalaute Apps Scriptin kautta. Palauttaa {ok, feedback} tai null, jos ei käytössä.
+  async function ai(payload) {
+    if (!url()) return null;
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 20000);
+    try {
+      const r = await fetch(url(), {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"},
+        body: JSON.stringify(Object.assign({action: "feedback"}, payload)), signal: ctl.signal});
+      const d = await r.json();
+      return d && typeof d.feedback === "string" && !d.error ? d : null;
+    } catch (e) { return null; } finally { clearTimeout(t); }
+  }
+
+  // Puhesynteesi: lausuu tekstin kokeen kielellä (esim. sv-SE).
+  let voices = [];
+  const loadVoices = () => { try { voices = speechSynthesis.getVoices(); } catch (e) {} };
+  if ("speechSynthesis" in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+  const voiceFor = lang => voices.find(v => v.lang && v.lang.replace("_", "-").toLowerCase() === lang.toLowerCase())
+    || voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
+  function speak(text, lang, rate) {
+    if (!lang || !("speechSynthesis" in window)) return false;
+    try {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lang; u.rate = rate || 0.9; const v = voiceFor(lang); if (v) u.voice = v;
+      speechSynthesis.speak(u); return true;
+    } catch (e) { return false; }
+  }
+  const canSpeak = lang => !!lang && "speechSynthesis" in window;
+
+  return {esc, store, json, today, parseDate, fiDate, relDay, lamps, log, flush, ai, speak, canSpeak};
 })();
