@@ -11,7 +11,8 @@ Lasten koe-aluekuulustelut puhelimeen. Lapsi valitsee nimensä ja kokeen. Kokeen
 
 Väärin mennyt kohde palaa samalla kierroksella uudelleen. Jokainen vastaus kirjataan Google Sheetsiin, ja vanhemmat näkevät kehityksen sivulta `parents.html`.
 
-- Sovellus: `index.html` (lisää puhelimen kotinäytölle: Safari → Jaa → Lisää Koti-valikkoon)
+- Sovellus: `index.html` (iPhone: Safari → Jaa → Lisää Koti-valikkoon)
+- Android-sovellus: [`koeharjoitus.apk`](https://eeros.github.io/koeharjoitus/koeharjoitus.apk). Kevyt kuori (`android/`), joka avaa saman sivun Androidin omassa WebView'ssa eikä tarvitse Chromea, joten Family Link voi antaa sille rajattoman ruutuajan. Puhesynteesi tulee puhelimesta (`window.AndroidTTS`). GitHub Actions rakentaa APK:n aina, kun `android/` muuttuu. APK on allekirjoitettu rakennuskohtaisella debug-avaimella, joten kuoren päivitys vaatii vanhan version poistamisen ensin; sivun sisältö päivittyy ilman uutta APK:ta.
 - Vanhemmille: `parents.html` (vaatii vanhempien avaimen)
 - Lokin vastaanotto: `apps-script/Code.gs` (käyttöönotto-ohje tiedoston alussa)
 - Asetukset: `assets/config.js` (`LOG_URL` = Apps Scriptin /exec-osoite)
