@@ -67,8 +67,11 @@ const KH = (() => {
   if ("speechSynthesis" in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
   const voiceFor = lang => voices.find(v => v.lang && v.lang.replace("_", "-").toLowerCase() === lang.toLowerCase())
     || voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
+  const bridge = () => window.AndroidTTS; // Android-sovelluksen oma puhesynteesi
   function speak(text, lang, rate) {
-    if (!lang || !("speechSynthesis" in window)) return false;
+    if (!lang) return false;
+    if (bridge()) { try { bridge().speak(String(text), lang, rate || 0.9); return true; } catch (e) { return false; } }
+    if (!("speechSynthesis" in window)) return false;
     try {
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
@@ -76,7 +79,8 @@ const KH = (() => {
       speechSynthesis.speak(u); return true;
     } catch (e) { return false; }
   }
-  const canSpeak = lang => !!lang && "speechSynthesis" in window;
+  const canSpeak = lang => !!lang && (!!bridge() || "speechSynthesis" in window);
+  const stopSpeak = () => { try { if (bridge()) bridge().stop(); else speechSynthesis.cancel(); } catch (e) {} };
 
-  return {esc, store, json, today, parseDate, fiDate, relDay, lamps, log, flush, ai, speak, canSpeak};
+  return {esc, store, json, today, parseDate, fiDate, relDay, lamps, log, flush, ai, speak, canSpeak, stopSpeak};
 })();

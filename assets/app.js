@@ -1,5 +1,5 @@
 {
-const {esc, store, json, today, parseDate, fiDate, relDay, lamps, log, ai, speak, canSpeak} = KH;
+const {esc, store, json, today, parseDate, fiDate, relDay, lamps, log, ai, speak, canSpeak, stopSpeak} = KH;
 const $ = s => document.querySelector(s);
 const view = $("#view"), titleEl = $("#title"), subEl = $("#sub"), backBtn = $("#back"), whoBtn = $("#who");
 const OK = ["Oikein!", "Hienoa!", "Juuri niin!", "Kyllä vain!", "Täsmälleen!", "Hyvin meni!"];
@@ -26,7 +26,7 @@ async function boot() {
 }
 
 function route() {
-  try { speechSynthesis.cancel(); } catch (e) {}
+  stopSpeak();
   const [cid, eid, mode] = decodeURIComponent(location.hash.slice(1)).split("/");
   const child = children.find(c => c.id === cid);
   if (!child) {
