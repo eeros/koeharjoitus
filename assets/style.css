@@ -110,3 +110,4 @@ del{background:var(--nobg);color:var(--no);border-radius:3px;padding:0 1px}
 .spk{background:transparent;border:0;min-height:32px;padding:0 6px 0 0;font-size:16px;cursor:pointer}
 .got{color:var(--ok);font-weight:800}
 .say{white-space:nowrap}
+.row.keys{margin-top:8px}.row.keys button{padding:8px 14px;font-size:15px}

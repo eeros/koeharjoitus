@@ -1,0 +1,906 @@
+{
+ "id": "2026-12-taavi-math-fractions",
+ "child": "taavi",
+ "subject": "Matematiikka",
+ "title": "Koe III: murtoluvut",
+ "date": "2026-12-09",
+ "math": true,
+ "prompts": {
+  "learn": "Muistatko?",
+  "write": "Laske ja kirjoita vastaus yksinkertaisimmassa muodossa (esim. 3/4 tai 2 1/2):"
+ },
+ "labels": [
+  "Käsitteet",
+  "Laskut"
+ ],
+ "scope": [
+  "Kappaleet 21–29: murtoluvut (kirjan s. 102–141)",
+  "Käy läpi kaikki teoria-laatikot ja tehtävät, tee mahdolliset tekemättömät tehtävät",
+  "21 Murtoluvun käsite: osoittaja, nimittäjä, sekaluku, muunnokset",
+  "22 Osan laskeminen kokonaisesta",
+  "23 Supistaminen ja laventaminen, pienin yhteinen nimittäjä, vertailu",
+  "24 Murto- ja sekalukujen yhteenlasku",
+  "25 Murto- ja sekalukujen vähennyslasku",
+  "26 Kertolasku kokonaisluvulla",
+  "27 Jakaminen kokonaisluvulla",
+  "28 Laskujärjestys",
+  "29 Jakson kertaus",
+  "Vastaus aina yksinkertaisimmassa muodossa: supista ja muunna sekaluvuksi",
+  "Sovelluksessa murtoluku kirjoitetaan 3/4 ja sekaluku 2 3/4"
+ ],
+ "quiz": [
+  {
+   "id": "q01",
+   "q": "Mitä murtoluvun nimittäjä kertoo?",
+   "a": [
+    "Kuinka moneen yhtä suureen osaan kokonainen on jaettu",
+    "Kuinka monta osaa on otettu",
+    "Kuinka monta kokonaista on",
+    "Kuinka suuri murtoluku on"
+   ],
+   "explain": "Nimittäjä (alaluku) kertoo osien määrän, osoittaja (yläluku) otettujen osien määrän.",
+   "hint": "Nimittäjä on viivan alla."
+  },
+  {
+   "id": "q02",
+   "q": "Mikä on 12/20 yksinkertaisimmassa muodossa?",
+   "a": [
+    "3/5",
+    "6/10",
+    "4/5",
+    "2/3"
+   ],
+   "explain": "Supistetaan 4:llä: 12 : 4 = 3 ja 20 : 4 = 5.",
+   "hint": "Millä luvulla sekä 12 että 20 jakautuvat?"
+  },
+  {
+   "id": "q03",
+   "q": "Mikä luvuista on yhtä suuri kuin 1/4?",
+   "a": [
+    "5/20",
+    "4/12",
+    "6/30",
+    "7/40"
+   ],
+   "explain": "5/20 supistuu 5:llä: 1/4.",
+   "hint": "Kokeile supistaa jokainen."
+  },
+  {
+   "id": "q04",
+   "q": "Mikä luvuista on yhtä suuri kuin 6/27?",
+   "a": [
+    "2/9",
+    "1/3",
+    "3/9",
+    "6/9"
+   ],
+   "explain": "Supistetaan 3:lla: 6 : 3 = 2 ja 27 : 3 = 9.",
+   "hint": "Sekä 6 että 27 ovat kolmen kertotaulussa."
+  },
+  {
+   "id": "q05",
+   "q": "Mikä on 3 1/4 murtolukuna?",
+   "a": [
+    "13/4",
+    "7/4",
+    "31/4",
+    "12/4"
+   ],
+   "explain": "3 · 4/4 = 12/4 ja 12/4 + 1/4 = 13/4.",
+   "hint": "Montako neljäsosaa on kolmessa kokonaisessa?"
+  },
+  {
+   "id": "q06",
+   "q": "Mikä on 27/14 sekalukuna?",
+   "a": [
+    "1 13/14",
+    "2 1/14",
+    "1 7/14",
+    "13 1/14"
+   ],
+   "explain": "27 : 14 = 1, jää 13. Siis 1 13/14.",
+   "hint": "Montako kertaa 14 mahtuu lukuun 27?"
+  },
+  {
+   "id": "q07",
+   "q": "Mikä luvuista on suurin?",
+   "a": [
+    "19/3",
+    "4 1/3",
+    "15/3",
+    "2 2/3"
+   ],
+   "explain": "19/3 = 6 1/3, 15/3 = 5, joten 19/3 on suurin.",
+   "hint": "Muunna kaikki sekaluvuiksi."
+  },
+  {
+   "id": "q08",
+   "q": "Kumpi on suurempi, 5/6 vai 7/10?",
+   "a": [
+    "5/6",
+    "7/10",
+    "Ne ovat yhtä suuret"
+   ],
+   "explain": "Samannimisiksi: 5/6 = 50/60 ja 7/10 = 42/60.",
+   "hint": "Muunna samannimisiksi."
+  },
+  {
+   "id": "q09",
+   "q": "Täydennä: 4/10 ? 2/5",
+   "a": [
+    "=",
+    "<",
+    ">"
+   ],
+   "explain": "2/5 lavennettuna 2:lla on 4/10, joten ne ovat yhtä suuret.",
+   "hint": "Lavenna 2/5 kymmenesosiksi."
+  },
+  {
+   "id": "q10",
+   "q": "Täydennä: 9/14 ? 6/7",
+   "a": [
+    "<",
+    ">",
+    "="
+   ],
+   "explain": "6/7 = 12/14, ja 9/14 < 12/14.",
+   "hint": "Lavenna 6/7 neljästoistaosiksi."
+  },
+  {
+   "id": "q11",
+   "q": "Mikä on lukujen 1/3 ja 1/8 pienin yhteinen nimittäjä?",
+   "a": [
+    "24",
+    "11",
+    "8",
+    "16"
+   ],
+   "explain": "24 on pienin luku, joka on sekä 3:n että 8:n kertotaulussa.",
+   "hint": "Käy läpi 8:n kertotaulua."
+  },
+  {
+   "id": "q12",
+   "q": "Mikä on lukujen 1/6 ja 1/4 pienin yhteinen nimittäjä?",
+   "a": [
+    "12",
+    "10",
+    "24",
+    "6"
+   ],
+   "explain": "12 on sekä 6:n että 4:n kertotaulussa, ja se on pienin tällainen.",
+   "hint": "24 käy myös, mutta onko pienempää?"
+  },
+  {
+   "id": "q13",
+   "q": "Paljonko on 1/4 tunnista?",
+   "a": [
+    "15 min",
+    "25 min",
+    "4 min",
+    "40 min"
+   ],
+   "explain": "Tunnissa on 60 min, ja 60 : 4 = 15.",
+   "hint": "Jaa 60 neljällä."
+  },
+  {
+   "id": "q14",
+   "q": "Paljonko on 4/6 luvusta 48?",
+   "a": [
+    "32",
+    "8",
+    "72",
+    "24"
+   ],
+   "explain": "Ensin 1/6: 48 : 6 = 8. Sitten 4 · 8 = 32.",
+   "hint": "Ensin yksi osa, sitten kerro."
+  },
+  {
+   "id": "q15",
+   "q": "Paljonko on 3/4 + 1/8?",
+   "a": [
+    "7/8",
+    "4/12",
+    "4/8",
+    "1"
+   ],
+   "explain": "3/4 = 6/8, ja 6/8 + 1/8 = 7/8.",
+   "hint": "Lavenna 3/4 kahdeksasosiksi."
+  },
+  {
+   "id": "q16",
+   "q": "Paljonko on 1 4/6 + 1 2/6?",
+   "a": [
+    "3",
+    "2 6/12",
+    "2 1/6",
+    "3 1/6"
+   ],
+   "explain": "1 + 1 = 2 ja 4/6 + 2/6 = 6/6 = 1, yhteensä 3.",
+   "hint": "Laske kokonaisosat ja murto-osat erikseen."
+  },
+  {
+   "id": "q17",
+   "q": "Paljonko on 3/5 − 3/10?",
+   "a": [
+    "3/10",
+    "0",
+    "6/5",
+    "1/5"
+   ],
+   "explain": "3/5 = 6/10, ja 6/10 − 3/10 = 3/10.",
+   "hint": "Lavenna 3/5 kymmenesosiksi."
+  },
+  {
+   "id": "q18",
+   "q": "Paljonko on 2 3/4 − 1 1/4?",
+   "a": [
+    "1 1/2",
+    "1 2/8",
+    "1 1/4",
+    "4"
+   ],
+   "explain": "2 − 1 = 1 ja 3/4 − 1/4 = 2/4 = 1/2.",
+   "hint": "Muista supistaa vastaus."
+  },
+  {
+   "id": "q19",
+   "q": "Paljonko on 4 1/6 − 5/6?",
+   "a": [
+    "3 1/3",
+    "4 4/6",
+    "3 2/3",
+    "1/3"
+   ],
+   "explain": "4 1/6 = 3 7/6, ja 3 7/6 − 5/6 = 3 2/6 = 3 1/3.",
+   "hint": "Muunna yksi kokonainen kuudesosiksi."
+  },
+  {
+   "id": "q20",
+   "q": "Täydennä: 5 − 6/10 ? 4 1/2",
+   "a": [
+    "<",
+    ">",
+    "="
+   ],
+   "explain": "5 − 6/10 = 4 4/10 ja 4 1/2 = 4 5/10, joten vasen on pienempi.",
+   "hint": "Muunna 1/2 kymmenesosiksi."
+  },
+  {
+   "id": "q21",
+   "q": "Paljonko on 4 · 3/5?",
+   "a": [
+    "2 2/5",
+    "12/20",
+    "7/5",
+    "3/20"
+   ],
+   "explain": "Kerrotaan osoittaja: 12/5 = 2 2/5.",
+   "hint": "Vain osoittaja kerrotaan."
+  },
+  {
+   "id": "q22",
+   "q": "Paljonko on 2 · 2 3/4?",
+   "a": [
+    "5 1/2",
+    "4 3/4",
+    "4 6/8",
+    "5 3/4"
+   ],
+   "explain": "2 · 2 = 4 ja 2 · 3/4 = 6/4 = 1 1/2, yhteensä 5 1/2.",
+   "hint": "Kerro kokonaisosa ja murto-osa erikseen."
+  },
+  {
+   "id": "q23",
+   "q": "Paljonko on 9/10 : 3?",
+   "a": [
+    "3/10",
+    "27/10",
+    "9/13",
+    "3/30"
+   ],
+   "explain": "Osoittaja jaetaan: 9 : 3 = 3, nimittäjä pysyy.",
+   "hint": "9 jakautuu kolmella tasan."
+  },
+  {
+   "id": "q24",
+   "q": "Paljonko on 3/4 : 2?",
+   "a": [
+    "3/8",
+    "3/2",
+    "6/4",
+    "1 1/2"
+   ],
+   "explain": "Lavenna: 3/4 = 6/8, ja 6/8 : 2 = 3/8.",
+   "hint": "3 ei jakaudu kahdella, joten lavenna ensin."
+  },
+  {
+   "id": "q25",
+   "q": "Paljonko on puolet luvusta 1/9?",
+   "a": [
+    "1/18",
+    "2/9",
+    "2/18",
+    "1/3"
+   ],
+   "explain": "1/9 = 2/18, ja puolet siitä on 1/18.",
+   "hint": "Puolet = jaa kahdella."
+  },
+  {
+   "id": "q26",
+   "q": "Täydennä: ___ : 4 = 1/5",
+   "a": [
+    "4/5",
+    "1/20",
+    "4/20",
+    "5/4"
+   ],
+   "explain": "4/5 : 4 = 1/5, koska osoittaja jaetaan neljällä.",
+   "hint": "Mikä osoittaja jaettuna 4:llä on 1?"
+  },
+  {
+   "id": "q27",
+   "q": "Täydennä: 1/2 : ___ = 1/10",
+   "a": [
+    "5",
+    "10",
+    "2",
+    "1/5"
+   ],
+   "explain": "1/2 = 5/10, ja 5/10 : 5 = 1/10.",
+   "hint": "Lavenna 1/2 kymmenesosiksi."
+  },
+  {
+   "id": "q28",
+   "q": "Mitä lasketaan laskujärjestyksessä ensin?",
+   "a": [
+    "Sulut",
+    "Kertolaskut",
+    "Yhteenlaskut",
+    "Kaikki vasemmalta oikealle"
+   ],
+   "explain": "Ensin sulut, sitten kerto- ja jakolaskut, lopuksi yhteen- ja vähennyslaskut.",
+   "hint": "Mikä 'suojaa' laskun?"
+  },
+  {
+   "id": "q29",
+   "q": "Paljonko on 3/8 + 2 · (1/8 + 2/8) − 2/8?",
+   "a": [
+    "7/8",
+    "1 3/8",
+    "3/8",
+    "9/8"
+   ],
+   "explain": "Sulut: 3/8. Kertolasku: 6/8. Sitten 3/8 + 6/8 − 2/8 = 7/8.",
+   "hint": "Sulut, kertolasku, yhteen ja vähennys."
+  },
+  {
+   "id": "q30",
+   "q": "Paljonko on 9/11 − 6/11 : 3?",
+   "a": [
+    "7/11",
+    "1/11",
+    "3/11",
+    "1/33"
+   ],
+   "explain": "Jakolasku ensin: 6/11 : 3 = 2/11. Sitten 9/11 − 2/11 = 7/11.",
+   "hint": "Jakolasku tehdään ennen vähennyslaskua."
+  },
+  {
+   "id": "q31",
+   "q": "Peiton 32 ruudusta 12 on oransseja. Mikä osa on oransseja?",
+   "a": [
+    "3/8",
+    "12/20",
+    "1/3",
+    "3/4"
+   ],
+   "explain": "12/32 supistuu 4:llä: 3/8.",
+   "hint": "Kirjoita 12/32 ja supista."
+  },
+  {
+   "id": "q32",
+   "q": "Mikä luku on yhtä suuri kuin 3 kokonaista, kun nimittäjä on 7?",
+   "a": [
+    "21/7",
+    "3/7",
+    "10/7",
+    "7/21"
+   ],
+   "explain": "Yksi kokonainen on 7/7, kolme on 21/7.",
+   "hint": "Montako seitsemäsosaa on kolmessa kokonaisessa?"
+  }
+ ],
+ "translations": [
+  {
+   "id": "t01",
+   "fi": "7/8 − 3/8 =",
+   "en": "1/2"
+  },
+  {
+   "id": "t02",
+   "fi": "1/4 + 3/8 =",
+   "en": "5/8"
+  },
+  {
+   "id": "t03",
+   "fi": "3/4 + 1/8 =",
+   "en": "7/8"
+  },
+  {
+   "id": "t04",
+   "fi": "Supista: 12/20",
+   "en": "3/5"
+  },
+  {
+   "id": "t05",
+   "fi": "Supista: 56/84",
+   "en": "2/3"
+  },
+  {
+   "id": "t06",
+   "fi": "Supista: 45/60",
+   "en": "3/4"
+  },
+  {
+   "id": "t07",
+   "fi": "Supista: 54/81",
+   "en": "2/3"
+  },
+  {
+   "id": "t08",
+   "fi": "Lavenna: 3/5 = ?/20. Kirjoita osoittaja.",
+   "en": "12"
+  },
+  {
+   "id": "t09",
+   "fi": "Muunna murtoluvuksi: 3 1/4",
+   "en": "13/4"
+  },
+  {
+   "id": "t10",
+   "fi": "Muunna murtoluvuksi: 5 3/8",
+   "en": "43/8"
+  },
+  {
+   "id": "t11",
+   "fi": "Muunna murtoluvuksi: 3 5/7",
+   "en": "26/7"
+  },
+  {
+   "id": "t12",
+   "fi": "Muunna murtoluvuksi: 2 1/5",
+   "en": "11/5"
+  },
+  {
+   "id": "t13",
+   "fi": "Muunna sekaluvuksi: 27/14",
+   "en": "1 13/14"
+  },
+  {
+   "id": "t14",
+   "fi": "Muunna sekaluvuksi: 13/2",
+   "en": "6 1/2"
+  },
+  {
+   "id": "t15",
+   "fi": "Pienin yhteinen nimittäjä luvuille 1/6 ja 1/9",
+   "en": "18"
+  },
+  {
+   "id": "t16",
+   "fi": "Täydennä: 3/7 + ? = 1",
+   "en": "4/7"
+  },
+  {
+   "id": "t17",
+   "fi": "Täydennä: 1/3 + ? = 1/2",
+   "en": "1/6"
+  },
+  {
+   "id": "t18",
+   "fi": "1/3 tunnista on montako minuuttia?",
+   "en": "20"
+  },
+  {
+   "id": "t19",
+   "fi": "1/8 vuorokaudesta on montako tuntia?",
+   "en": "3"
+  },
+  {
+   "id": "t20",
+   "fi": "3/5 luvusta 125",
+   "en": "75"
+  },
+  {
+   "id": "t21",
+   "fi": "2/3 luvusta 186",
+   "en": "124"
+  },
+  {
+   "id": "t22",
+   "fi": "5/9 luvusta 108",
+   "en": "60"
+  },
+  {
+   "id": "t23",
+   "fi": "3/8 luvusta 160",
+   "en": "60"
+  },
+  {
+   "id": "t24",
+   "fi": "3 2/3 + 2 5/6 =",
+   "en": "6 1/2"
+  },
+  {
+   "id": "t25",
+   "fi": "1 4/5 + 2 3/10 =",
+   "en": "4 1/10"
+  },
+  {
+   "id": "t26",
+   "fi": "2 3/4 + 7/16 =",
+   "en": "3 3/16"
+  },
+  {
+   "id": "t27",
+   "fi": "4/5 − 2/3 =",
+   "en": "2/15"
+  },
+  {
+   "id": "t28",
+   "fi": "3/4 − 2/8 =",
+   "en": "1/2"
+  },
+  {
+   "id": "t29",
+   "fi": "4 1/6 − 5/6 =",
+   "en": "3 1/3"
+  },
+  {
+   "id": "t30",
+   "fi": "2 3/5 − 4/5 =",
+   "en": "1 4/5"
+  },
+  {
+   "id": "t31",
+   "fi": "3 1/4 − 1 3/4 =",
+   "en": "1 1/2"
+  },
+  {
+   "id": "t32",
+   "fi": "8 − 1 4/6 =",
+   "en": "6 1/3"
+  },
+  {
+   "id": "t33",
+   "fi": "1 − 2/7 =",
+   "en": "5/7"
+  },
+  {
+   "id": "t34",
+   "fi": "3 3/10 − 1/2 =",
+   "en": "2 4/5"
+  },
+  {
+   "id": "t35",
+   "fi": "2 1/5 − 3/4 =",
+   "en": "1 9/20"
+  },
+  {
+   "id": "t36",
+   "fi": "5 2/9 − 1 1/3 =",
+   "en": "3 8/9"
+  },
+  {
+   "id": "t37",
+   "fi": "3 · 5/8 =",
+   "en": "1 7/8"
+  },
+  {
+   "id": "t38",
+   "fi": "6 · 4/7 =",
+   "en": "3 3/7"
+  },
+  {
+   "id": "t39",
+   "fi": "2 · 2 3/4 =",
+   "en": "5 1/2"
+  },
+  {
+   "id": "t40",
+   "fi": "5 · 2 1/4 =",
+   "en": "11 1/4"
+  },
+  {
+   "id": "t41",
+   "fi": "6 · 1 5/6 =",
+   "en": "11"
+  },
+  {
+   "id": "t42",
+   "fi": "4 · 6 3/5 =",
+   "en": "26 2/5"
+  },
+  {
+   "id": "t43",
+   "fi": "6/7 : 3 =",
+   "en": "2/7"
+  },
+  {
+   "id": "t44",
+   "fi": "3/4 : 2 =",
+   "en": "3/8"
+  },
+  {
+   "id": "t45",
+   "fi": "4/5 : 3 =",
+   "en": "4/15"
+  },
+  {
+   "id": "t46",
+   "fi": "1 3/7 : 5 =",
+   "en": "2/7"
+  },
+  {
+   "id": "t47",
+   "fi": "2 1/4 : 3 =",
+   "en": "3/4"
+  },
+  {
+   "id": "t48",
+   "fi": "2 · 3/7 + 5/7 =",
+   "en": "1 4/7"
+  },
+  {
+   "id": "t49",
+   "fi": "2 · (3/7 + 5/7) =",
+   "en": "2 2/7"
+  },
+  {
+   "id": "t50",
+   "fi": "9/11 − 6/11 : 3 =",
+   "en": "7/11"
+  },
+  {
+   "id": "t51",
+   "fi": "(9/11 − 6/11) : 3 =",
+   "en": "1/11"
+  },
+  {
+   "id": "t52",
+   "fi": "3 2/9 − (1 7/9 + 1 3/9) =",
+   "en": "1/9"
+  },
+  {
+   "id": "t53",
+   "fi": "4/5 + 4/5 : 2 =",
+   "en": "1 1/5"
+  },
+  {
+   "id": "t54",
+   "fi": "3 · (1/6 + 2/3) − 1/2 =",
+   "en": "2"
+  },
+  {
+   "id": "t55",
+   "fi": "(1/2 + 1/3) : 5 =",
+   "en": "1/6"
+  },
+  {
+   "id": "t56",
+   "fi": "Linnea katsoi kaksi elokuvaa, 1 4/6 h ja 1 2/6 h. Kuinka monta tuntia yhteensä?",
+   "en": "3"
+  },
+  {
+   "id": "t57",
+   "fi": "Tilattiin 9 pitsaa. Syötiin 4 1/4 ja 3 3/4. Kuinka paljon pitsaa jäi?",
+   "en": "1"
+  },
+  {
+   "id": "t58",
+   "fi": "Oopperalaulaja harjoittelee 7 1/4 h viikossa, viulisti 1 3/4 h vähemmän. Kuinka kauan viulisti harjoittelee (h)?",
+   "en": "5 1/2"
+  },
+  {
+   "id": "t59",
+   "fi": "Kenraaliharjoitus kestää 2 2/5 h ja esitys 1 3/5 h. Kuinka paljon kauemmin harjoitus kestää (h)?",
+   "en": "4/5"
+  },
+  {
+   "id": "t60",
+   "fi": "Bändi tulee 2 1/4 h ennen keikkaa, keikka kestää 1 1/2 h ja bändi lähtee 3/4 h keikan jälkeen. Kuinka kauan bändi on paikalla (h)?",
+   "en": "4 1/2"
+  },
+  {
+   "id": "t61",
+   "fi": "Valmistelut 3 1/3 h, konsertti 1 4/6 h ja siivous 2 1/6 h. Kuinka kauan salia tarvitaan (h)?",
+   "en": "7 1/6"
+  },
+  {
+   "id": "t62",
+   "fi": "Esitykseen myydään 120 lippua, niistä 4/5 aikuisten lippuja. Montako aikuisten lippua?",
+   "en": "96"
+  },
+  {
+   "id": "t63",
+   "fi": "180 tuolista 3/4 on käytössä. Montako tuolia jää vapaaksi?",
+   "en": "45"
+  },
+  {
+   "id": "t64",
+   "fi": "Kuudesluokkalaisia on 48. Heistä 3/8 harrastaa joukkuelajeja ja 2/12 musiikkia. Kuinka moni harrastaa jotain muuta?",
+   "en": "22"
+  },
+  {
+   "id": "t65",
+   "fi": "Museossa on 180 teosta. 1/3 on veistoksia ja 1/4 maalauksia. Kuinka paljon enemmän on veistoksia?",
+   "en": "15"
+  },
+  {
+   "id": "t66",
+   "fi": "Teatterissa on 240 paikkaa: 5/12 kalliita ja 1/3 keskihintaisia, loput edullisia. Montako edullista paikkaa?",
+   "en": "60"
+  },
+  {
+   "id": "t67",
+   "fi": "Kangasta on 20 3/4 m. Uusiin pukuihin tarvitaan 1 1/8 m vähemmän. Kuinka monta metriä tarvitaan?",
+   "en": "19 5/8"
+  }
+ ],
+ "words": [
+  {
+   "title": "Murtoluvun käsite (kpl 21)",
+   "items": [
+    [
+     "Kuinka monta osaa on otettu. Luvussa 2/3 osoittaja on 2.",
+     "Mitä murtoluvun osoittaja (yläluku) kertoo?"
+    ],
+    [
+     "Kuinka moneen yhtä suureen osaan kokonainen on jaettu. Luvussa 2/3 nimittäjä on 3.",
+     "Mitä murtoluvun nimittäjä (alaluku) kertoo?"
+    ],
+    [
+     "Kun osoittaja on suurempi kuin nimittäjä: 9/4 = 2 1/4.",
+     "Milloin murtoluvun voi ilmoittaa sekalukuna?"
+    ],
+    [
+     "Kokonaisosa 2 ja murto-osa 1/4.",
+     "Mistä osista sekaluku 2 1/4 koostuu?"
+    ],
+    [
+     "Kokonaiset murto-osiksi ja murto-osa lisäksi: 2 1/4 = 2 · 4/4 + 1/4 = 9/4.",
+     "Miten sekaluku muutetaan murtoluvuksi?"
+    ],
+    [
+     "Jaa osoittaja nimittäjällä: 27/14 → 27 : 14 = 1, jää 13, eli 1 13/14.",
+     "Miten murtoluku muutetaan sekaluvuksi?"
+    ],
+    [
+     "Kokonainen on 7/7, joten 7/7 − 2/7 = 5/7.",
+     "Mitä on 1 − 2/7?"
+    ]
+   ]
+  },
+  {
+   "title": "Osa kokonaisesta (kpl 22)",
+   "items": [
+    [
+     "Jaa luku nimittäjällä: 18 : 6 = 3.",
+     "Miten lasketaan yksi osa luvusta, esim. 1/6 luvusta 18?"
+    ],
+    [
+     "Ensin yksi osa, sitten kerro osoittajalla: 18 : 6 · 4 = 12.",
+     "Miten lasketaan monta osaa luvusta, esim. 4/6 luvusta 18?"
+    ],
+    [
+     "200 m, koska 1 km = 1000 m ja 1000 : 5 = 200.",
+     "Paljonko on 1/5 kilometristä?"
+    ],
+    [
+     "15 min, koska tunti = 60 min ja 60 : 4 = 15.",
+     "Paljonko on 1/4 tunnista?"
+    ],
+    [
+     "4 tuntia, koska vuorokausi = 24 h ja 24 : 6 = 4.",
+     "Paljonko on 1/6 vuorokaudesta?"
+    ]
+   ]
+  },
+  {
+   "title": "Supistaminen ja laventaminen (kpl 23)",
+   "items": [
+    [
+     "Osoittaja ja nimittäjä kerrotaan samalla luvulla: 2/6 = 6/18 (· 3).",
+     "Mitä laventaminen tarkoittaa?"
+    ],
+    [
+     "Osoittaja ja nimittäjä jaetaan samalla luvulla: 2/6 = 1/3 (: 2).",
+     "Mitä supistaminen tarkoittaa?"
+    ],
+    [
+     "Ei muuta. 1/3, 2/6 ja 6/18 ovat yhtä suuria.",
+     "Muuttaako supistaminen tai laventaminen murtoluvun suuruutta?"
+    ],
+    [
+     "Pienin luku, joka on molempien nimittäjien kertotaulussa. Luvuille 2/3 ja 3/4 se on 12.",
+     "Mikä on pienin yhteinen nimittäjä?"
+    ],
+    [
+     "Muunna samannimisiksi ja vertaa osoittajia: 3/4 = 9/12 ja 5/6 = 10/12, joten 3/4 < 5/6.",
+     "Miten erinimisiä murtolukuja verrataan?"
+    ]
+   ]
+  },
+  {
+   "title": "Yhteen- ja vähennyslasku (kpl 24–25)",
+   "items": [
+    [
+     "Osoittajat lasketaan yhteen, nimittäjä pysyy samana: 4/12 + 5/12 = 9/12 = 3/4.",
+     "Miten samannimiset murtoluvut lasketaan yhteen?"
+    ],
+    [
+     "Yksinkertaisimmassa muodossa: supista ja muunna sekaluvuksi, jos mahdollista. 6/5 = 1 1/5.",
+     "Missä muodossa vastaus ilmoitetaan?"
+    ],
+    [
+     "Kokonaisosat ja murto-osat erikseen: 1 2/6 + 2 2/6 = 3 4/6 = 3 2/3.",
+     "Miten sekaluvut lasketaan yhteen?"
+    ],
+    [
+     "Supista tai lavenna ensin samannimisiksi: 2/4 + 2/8 = 4/8 + 2/8 = 6/8 = 3/4.",
+     "Miten erinimiset murtoluvut lasketaan yhteen tai vähennetään?"
+    ],
+    [
+     "Kokonaisosat ensin, sitten murto-osat: 2 3/4 − 1 1/4 = 1 2/4 = 1 1/2.",
+     "Miten sekaluvuista vähennetään?"
+    ],
+    [
+     "Muunna yksi kokonainen murto-osiksi: 4 1/6 = 3 7/6, ja 3 7/6 − 5/6 = 3 2/6 = 3 1/3. Tai sekaluku murtoluvuksi: 25/6 − 5/6 = 20/6 = 3 1/3.",
+     "Mitä teet, jos murto-osa ei riitä, esim. 4 1/6 − 5/6?"
+    ]
+   ]
+  },
+  {
+   "title": "Kerto- ja jakolasku (kpl 26–27)",
+   "items": [
+    [
+     "Kerrotaan osoittaja, nimittäjä pysyy: 4 · 3/5 = 12/5 = 2 2/5.",
+     "Miten murtoluku kerrotaan kokonaisluvulla?"
+    ],
+    [
+     "Muunna murtoluvuksi: 2 · 2 3/4 = 2 · 11/4 = 22/4 = 5 1/2. Tai osat erikseen: 2 · 2 + 2 · 3/4 = 4 + 6/4 = 5 1/2.",
+     "Miten sekaluku kerrotaan kokonaisluvulla?"
+    ],
+    [
+     "Jaetaan osoittaja: 9/10 : 3 = 3/10.",
+     "Miten murtoluku jaetaan kokonaisluvulla, kun osoittaja jakautuu tasan?"
+    ],
+    [
+     "Lavenna ensin, niin että osoittaja jakautuu: 3/4 = 6/8 ja 6/8 : 2 = 3/8.",
+     "Entä jos osoittaja ei jakaudu tasan, esim. 3/4 : 2?"
+    ],
+    [
+     "Muunna ensin murtoluvuksi: 2 1/4 : 3 = 9/4 : 3 = 3/4.",
+     "Miten sekaluku jaetaan kokonaisluvulla?"
+    ]
+   ]
+  },
+  {
+   "title": "Laskujärjestys (kpl 28)",
+   "items": [
+    [
+     "1. sulut 2. kerto- ja jakolaskut vasemmalta oikealle 3. yhteen- ja vähennyslaskut vasemmalta oikealle.",
+     "Mikä on laskujärjestys?"
+    ],
+    [
+     "Jakolasku ensin: 6/11 : 3 = 2/11, ja 9/11 − 2/11 = 7/11.",
+     "Paljonko on 9/11 − 6/11 : 3?"
+    ],
+    [
+     "Sulut ensin: 3/11, ja 3/11 : 3 = 1/11.",
+     "Paljonko on (9/11 − 6/11) : 3?"
+    ]
+   ]
+  }
+ ]
+}

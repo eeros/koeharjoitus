@@ -56,7 +56,7 @@ function itemsOf(ex) {
   }));
   (ex.translations || []).forEach(t => {
     const id = "t:" + t.id; if (seen.has(id)) return; seen.add(id);
-    out.push({id, type: "sentence", group: "Lauseet", prompt: t.fi, answer: t.en});
+    out.push({id, type: "sentence", group: (ex.labels || [])[1] || "Lauseet", prompt: t.fi, answer: t.en});
   });
   return out;
 }
@@ -98,6 +98,22 @@ function check(answer, target) {
   if (parts.length > 1 && parts.includes(a)) return {res: "part"};
   if (fold(a) === fold(t)) return {res: "accent"};
   return {res: "wrong"};
+}
+// Matematiikka: luvut muodossa "3", "3/4" tai "2 3/4". Yksiköt ja sanat ohitetaan.
+function parseNum(s) {
+  s = String(s).replace(/[−–]/g, "-").replace(/[a-zåäö.]+/gi, " ").replace(/\s*\/\s*/g, "/").replace(/\s+/g, " ").trim();
+  let m = s.match(/^(-?\d+) (\d+)\/(\d+)$/);
+  if (m) { const w = +m[1], n = +m[2], d = +m[3]; return d ? {n: (w < 0 ? -1 : 1) * (Math.abs(w) * d + n), d, s} : null; }
+  m = s.match(/^(-?\d+)\/(\d+)$/); if (m) return +m[2] ? {n: +m[1], d: +m[2], s} : null;
+  m = s.match(/^-?\d+$/); return m ? {n: +s, d: 1, s} : null;
+}
+function mathCheck(answer, target) {
+  if (!String(answer).trim()) return {res: "empty"};
+  const a = parseNum(answer), t = parseNum(target);
+  if (!t) return check(answer, target);
+  if (!a) return {res: "wrong"};
+  if (a.n * t.d !== t.n * a.d) return {res: "wrong"};
+  return a.s === t.s ? {res: "ok"} : {res: "form"};
 }
 // Kirjaintason ero: merkitsee puuttuvat (ins) ja ylimääräiset (del) kirjaimet.
 function similarity(a, b) {
@@ -145,12 +161,12 @@ function showExams(child) {
 /* ---------- Kokeen etusivu ---------- */
 
 const MODES = [
-  {id: "learn", t: "Opettele", d: "Kortit: katso, muista, kerro osasitko. Vaikeat tulevat useammin.", need: "items"},
-  {id: "write", t: "Kirjoita", d: "Kirjoita itse. Näet tarkalleen, mikä kirjain meni väärin.", need: "items"},
+  {id: "learn", t: "Opettele", d: "Kortit: katso, muista, kerro osasitko. Vaikeat tulevat useammin.", need: "items", mathD: "Käsitteet ja laskutavat korteilla. Vaikeat tulevat useammin."},
+  {id: "write", t: "Kirjoita", d: "Kirjoita itse. Näet tarkalleen, mikä kirjain meni väärin.", need: "items", mathD: "Laske ja kirjoita vastaus. Väärästä saat tekoälyopettajan vinkin."},
   {id: "build", t: "Rakenna lause", d: "Napauta sanat oikeaan järjestykseen.", need: "build"},
   {id: "listen", t: "Kuuntele ja kirjoita", d: "Kuuntele ääntäminen ja kirjoita, mitä kuulit.", need: "lang"},
   {id: "quiz", t: "Visa", d: "Monivalinnat. Väärät kysytään lopuksi uudelleen.", need: "quiz"},
-  {id: "words", t: "Sanalista", d: "Kaikki sanat, käännökset piilossa.", need: "words"},
+  {id: "words", t: "Sanalista", d: "Kaikki sanat, käännökset piilossa.", need: "words", mathT: "Käsitelista", mathD: "Kaikki käsitteet, vastaukset piilossa."},
   {id: "scope", t: "Koealue", d: "Mitä kokeessa kysytään.", need: "scope"}
 ];
 function available(ex, need) {
@@ -172,7 +188,7 @@ async function openExam(child, eid, mode) {
     catch (e) { view.innerHTML = '<div class="card lift empty">Kokeen lataus ei onnistunut.</div>'; return; }
   }
   const m = MODES.find(x => x.id === mode && available(ex, x.need));
-  header(m ? m.t : meta.title, m ? meta.title : meta.subject + " · koe " + relDay(meta.date), true, child.name);
+  header(m ? (ex.math && m.mathT) || m.t : meta.title, m ? meta.title : meta.subject + " · koe " + relDay(meta.date), true, child.name);
   const ctx = {child, ex, go: md => location.hash = child.id + "/" + eid + (md ? "/" + md : "")};
   if (!m) return hub(ctx);
   view.innerHTML = '<div id="pane" class="lift" style="position:relative"></div>';
@@ -189,11 +205,11 @@ function hub({child, ex, go}) {
     : "Hyvin menee! Kun mittari on yli 80 % ja visa menee hyvin, olet valmis.";
   const lt = ltGet(child.id, ex.id), dueN = itemsOf(ex).filter(i => lt[i.id] && lt[i.id].due <= Date.now()).length;
   view.innerHTML = `<div class="card lift">
-      <div class="meter"><div class="big">${pct} %</div><div><b>hallussa</b><span class="muted">${s.started ? `Harjoiteltu ${s.started}/${s.all[1]} · ` : ""}Sanat ${s.words[0]}/${s.words[1]} · Lauseet ${s.sents[0]}/${s.sents[1]}${s.best ? ` · Visan paras ${s.best.score}/${s.best.total}` : ""}</span></div></div>
+      <div class="meter"><div class="big">${pct} %</div><div><b>hallussa</b><span class="muted">${s.started ? `Harjoiteltu ${s.started}/${s.all[1]} · ` : ""}${esc((ex.labels || ["Sanat"])[0])} ${s.words[0]}/${s.words[1]} · ${esc((ex.labels || [, "Lauseet"])[1])} ${s.sents[0]}/${s.sents[1]}${s.best ? ` · Visan paras ${s.best.score}/${s.best.total}` : ""}</span></div></div>
       <div class="bar" style="margin:12px 0 10px"><i style="width:${pct}%"></i></div>
       <p style="margin:0">${esc(ready)}${dueN ? ` <b>${dueN} kerrattavaa odottaa.</b>` : ""}</p>
     </div>
-    <div class="modes">${MODES.filter(x => available(ex, x.need)).map(x => `<button class="mode" data-m="${x.id}"><b>${x.t}</b><span>${x.d}</span></button>`).join("")}</div>`;
+    <div class="modes">${MODES.filter(x => available(ex, x.need)).map(x => `<button class="mode" data-m="${x.id}"><b>${(ex.math && x.mathT) || x.t}</b><span>${(ex.math && x.mathD) || x.d}</span></button>`).join("")}</div>`;
   view.querySelectorAll("[data-m]").forEach(b => b.onclick = () => go(b.dataset.m));
 }
 
@@ -236,8 +252,10 @@ function wireSay(root, ex) { root.querySelectorAll("[data-say]").forEach(b => b.
 
 function learn(ctx) {
   const {ex} = ctx;
-  session(ctx, "card", itemsOf(ex), (item, stage, record, next) => {
-    stage.innerHTML = `<p class="lead" style="margin:0 0 6px">Mitä tämä on ${esc(ex.translateTo || "kohdekielellä")}?</p>
+  // Matematiikassa Opettele-kortit ovat käsitteitä ja laskutapoja; laskut harjoitellaan Kirjoita-tilassa.
+  const pool = ex.math ? itemsOf(ex).filter(i => i.type === "word") : itemsOf(ex);
+  session(ctx, "card", pool, (item, stage, record, next) => {
+    stage.innerHTML = `<p class="lead" style="margin:0 0 6px">${esc((ex.prompts || {}).learn || `Mitä tämä on ${ex.translateTo || "kohdekielellä"}?`)}</p>
       <p class="q prompt">${esc(item.prompt)}</p><div id="back"></div>
       <div class="row" id="ctl"><button class="main" id="show">Näytä vastaus</button></div>`;
     stage.querySelector("#show").onclick = () => {
@@ -252,13 +270,16 @@ function learn(ctx) {
 /* ---------- Kirjoita ja Kuuntele ---------- */
 
 function typed(ctx, mode) {
-  const {child, ex} = ctx, listenMode = mode === "listen";
-  session(ctx, mode, itemsOf(ex), (item, stage, record, next) => {
+  const {child, ex} = ctx, listenMode = mode === "listen", math = !!ex.math;
+  // Matematiikassa käsitekortit vain Opettele-tilassa; Kirjoita-tilassa lasketaan tehtäviä.
+  const pool = math ? itemsOf(ex).filter(i => i.type === "sentence") : itemsOf(ex);
+  session(ctx, mode, pool, (item, stage, record, next) => {
     stage.innerHTML = listenMode
       ? `<p class="lead" style="margin:0 0 10px">Kuuntele ja kirjoita, mitä kuulit.</p>
          <div class="row" style="margin:0 0 12px"><button class="main" id="play">🔊 Kuuntele</button><button class="ghost" id="slow">Hitaasti</button></div>`
-      : `<p class="lead" style="margin:0 0 6px">Kirjoita ${esc(ex.translateTo || "kohdekielellä")}:</p><p class="q prompt">${esc(item.prompt)}</p>`;
-    stage.innerHTML += `<form id="f"><input id="a" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Vastaus" lang="${esc(ex.lang || "fi")}">
+      : `<p class="lead" style="margin:0 0 6px">${esc((ex.prompts || {}).write || `Kirjoita ${ex.translateTo || "kohdekielellä"}:`)}</p><p class="q prompt">${esc(item.prompt)}</p>`;
+    stage.innerHTML += `<form id="f"><input id="a" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Vastaus" lang="${esc(ex.lang || "fi")}"${math ? ' inputmode="numeric"' : ""}>
+      ${math ? `<div class="row keys"><button type="button" class="ghost" data-k="/">/  murtoviiva</button><button type="button" class="ghost" data-k=" ">välilyönti</button><button type="button" class="ghost" data-k="⌫">⌫</button></div>` : ""}
       <div class="row"><button class="main">Tarkista</button><button type="button" class="ghost" id="skip">En tiedä</button></div></form><div id="res"></div>`;
     const input = stage.querySelector("#a"), res = stage.querySelector("#res");
     if (listenMode) {
@@ -266,6 +287,12 @@ function typed(ctx, mode) {
       stage.querySelector("#play").onclick = () => play(0.9); stage.querySelector("#slow").onclick = () => play(0.6);
       setTimeout(() => play(0.9), 250);
     }
+    stage.querySelectorAll("[data-k]").forEach(b => b.onclick = () => {
+      const k = b.dataset.k, i = input.selectionStart ?? input.value.length, j = input.selectionEnd ?? i, v = input.value;
+      if (k === "⌫") { const from = i === j ? Math.max(0, i - 1) : i; input.value = v.slice(0, from) + v.slice(j); input.setSelectionRange(from, from); }
+      else { input.value = v.slice(0, i) + k + v.slice(j); input.setSelectionRange(i + 1, i + 1); }
+      input.focus();
+    });
     input.focus();
     const finish = (r, answer, html, aiAsk) => {
       stage.querySelector("#f").remove();
@@ -273,19 +300,20 @@ function typed(ctx, mode) {
       wireSay(res, ex);
       let rec = r; const n = res.querySelector("#n");
       n.onclick = () => { record(rec, answer); next(); }; n.focus();
-      if (aiAsk) askAI(ctx, item, answer, res.querySelector("#aifb"), ok => { if (ok && rec < 2) { rec = 2; } });
+      if (aiAsk) askAI(ctx, item, answer, res.querySelector("#aifb"), ok => { if (ok && rec < 2 && !math) { rec = 2; } });
     };
     stage.querySelector("#skip").onclick = () => finish(0, "", `<div class="fb no"><b>Ei haittaa, opettele tämä:</b><span class="answer">${esc(item.answer)}</span>${listenMode ? `<span class="muted">${esc(item.prompt)}</span>` : ""}</div>`);
     stage.querySelector("#f").onsubmit = e => {
       e.preventDefault();
-      const v = input.value, c = check(v, item.answer);
+      const v = input.value, c = math ? mathCheck(v, item.answer) : check(v, item.answer);
       if (c.res === "empty") { input.focus(); return; }
       const fi = listenMode ? `<span class="muted">Suomeksi: ${esc(item.prompt)}</span>` : "";
       if (c.res === "ok") return finish(2, v, `<div class="fb ok"><b>${pick(OK)}</b><span class="answer">${esc(item.answer)}</span>${fi}</div>`);
+      if (c.res === "form") return finish(1, v, `<div class="fb ok"><b>Oikea arvo! Kokeessa vastaus kirjoitetaan yksinkertaisimmassa muodossa (supista ja muuta sekaluvuksi):</b><span class="answer">${esc(item.answer)}</span></div>`);
       if (c.res === "part") return finish(1, v, `<div class="fb ok"><b>Oikein, mutta opettele molemmat muodot:</b><span class="answer">${esc(item.answer)}</span>${fi}</div>`);
-      const head = c.res === "accent" ? "Melkein! Tarkista kirjaimet å, ä ja ö." : pick(NO);
+      const head = c.res === "accent" ? "Melkein! Tarkista kirjaimet å, ä ja ö." : math ? "Ei vielä. Katso oikea vastaus ja laske uudelleen." : pick(NO);
       finish(c.res === "accent" ? 1 : 0, v, `<div class="fb no"><b>${head}</b>
-        ${similarity(v, item.answer) >= 0.5 ? `<span class="diff">${diffHtml(v, item.answer)}</span>
+        ${!math && similarity(v, item.answer) >= 0.5 ? `<span class="diff">${diffHtml(v, item.answer)}</span>
         <span class="muted legend"><ins>vihreä</ins> puuttui, <del>punainen</del> ylimääräinen</span>` : `<span class="muted">Sinä: ${esc(v)}</span>`}
         <span class="muted">Oikein: <b>${esc(item.answer)}</b>${listenMode ? " · " + esc(item.prompt) : ""}</span></div>`, true);
     };
