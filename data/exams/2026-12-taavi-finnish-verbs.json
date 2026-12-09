@@ -1,0 +1,852 @@
+{
+ "id": "2026-12-taavi-finnish-verbs",
+ "child": "taavi",
+ "subject": "Äidinkieli",
+ "title": "Verbikoe",
+ "date": "2026-12-10",
+ "prompts": {
+  "learn": "Muistatko?",
+  "write": "Kirjoita vastaus:"
+ },
+ "labels": [
+  "Käsitteet",
+  "Tehtävät"
+ ],
+ "modes": {
+  "learn": {
+   "d": "Käsitteet ja aikamuodot korteilla. Vaikeat tulevat useammin."
+  },
+  "write": {
+   "d": "Taivuta verbit ja muuta lauseita. Tarkka vertailu ja tekoälyopettajan vinkit."
+  },
+  "words": {
+   "t": "Käsitelista",
+   "d": "Kaikki käsitteet, vastaukset piilossa."
+  }
+ },
+ "scope": [
+  "Huima s. 76–81 (Peli joka muuttaa maailmaa: verbit)",
+  "Välkky s. 84–85 (Kielitieto: verbin taivutus)",
+  "Koe 10.12.2026 klo 12.00–13.15",
+  "Verbit ilmaisevat tekemistä, olemista tai tapahtumista; perusmuoto (täytyy-testi)",
+  "Persoonamuodot: yks. 1.–3. p., mon. 1.–3. p. ja passiivi",
+  "Myönteinen ja kielteinen muoto (en, et, ei, emme, ette, eivät)",
+  "Aikamuodot: preesens, imperfekti, perfekti (olla preesensissä + verbi), pluskvamperfekti (olla imperfektissä + verbi)",
+  "Verbin muodon tunnistaminen: persoona, aikamuoto, myönteinen/kielteinen",
+  "Puhekieli yleiskieleksi"
+ ],
+ "quiz": [
+  {
+   "id": "q01",
+   "q": "Mikä aikamuoto ilmaisee nykyaikaa ja tulevaisuutta?",
+   "a": [
+    "preesens",
+    "imperfekti",
+    "perfekti",
+    "pluskvamperfekti"
+   ],
+   "explain": "Preesens: Riimi lähtee matkalle.",
+   "hint": "Tapahtuu nyt."
+  },
+  {
+   "id": "q02",
+   "q": "Missä aikamuodossa on olla-verbi imperfektissä ja pääverbi?",
+   "a": [
+    "pluskvamperfekti",
+    "perfekti",
+    "imperfekti",
+    "preesens"
+   ],
+   "explain": "Pluskvamperfekti: oli lähtenyt.",
+   "hint": "oli + verbi"
+  },
+  {
+   "id": "q03",
+   "q": "Missä aikamuodossa on olla-verbi preesensissä ja pääverbi?",
+   "a": [
+    "perfekti",
+    "pluskvamperfekti",
+    "imperfekti",
+    "preesens"
+   ],
+   "explain": "Perfekti: on lähtenyt.",
+   "hint": "on + verbi"
+  },
+  {
+   "id": "q04",
+   "q": "Mikä on verbin perusmuoto, kun verbi on ”en ole ajatellut”?",
+   "a": [
+    "ajatella",
+    "ajatellut",
+    "ajattelen",
+    "ole"
+   ],
+   "explain": "Ajattele eteen sana täytyy: täytyy ajatella.",
+   "hint": "Täytyy …"
+  },
+  {
+   "id": "q05",
+   "q": "Mikä persoonamuoto ei kerro, kuka tekee?",
+   "a": [
+    "passiivi",
+    "yks. 3. p.",
+    "mon. 3. p.",
+    "perusmuoto"
+   ],
+   "explain": "Passiivi on persoonamuoto, mutta siitä ei näe tekijää: osataan.",
+   "hint": "Esim. ”pelataan”."
+  },
+  {
+   "id": "q06",
+   "q": "Missä muodossa on ”osuimme”?",
+   "a": [
+    "mon. 1. p. imperfekti",
+    "mon. 1. p. preesens",
+    "mon. 2. p. imperfekti",
+    "mon. 1. p. perfekti"
+   ],
+   "explain": "Me osuimme: mennyttä aikaa ilman olla-verbiä.",
+   "hint": "Kuka? Milloin?"
+  },
+  {
+   "id": "q07",
+   "q": "Missä muodossa on ”olette pudonneet”?",
+   "a": [
+    "mon. 2. p. perfekti",
+    "mon. 2. p. pluskvamperfekti",
+    "mon. 3. p. perfekti",
+    "mon. 2. p. imperfekti"
+   ],
+   "explain": "Olette = olla preesensissä, siis perfekti.",
+   "hint": "olette vai olitte?"
+  },
+  {
+   "id": "q08",
+   "q": "Missä muodossa on ”eivät löytäneet”?",
+   "a": [
+    "mon. 3. p. imperfekti, kielteinen",
+    "mon. 3. p. preesens, kielteinen",
+    "mon. 3. p. perfekti, kielteinen",
+    "yks. 3. p. imperfekti, kielteinen"
+   ],
+   "explain": "He eivät löytäneet: kielteinen imperfekti.",
+   "hint": "eivät = he"
+  },
+  {
+   "id": "q09",
+   "q": "Missä muodossa on ”olit onnistunut”?",
+   "a": [
+    "yks. 2. p. pluskvamperfekti",
+    "yks. 2. p. perfekti",
+    "yks. 2. p. imperfekti",
+    "mon. 2. p. pluskvamperfekti"
+   ],
+   "explain": "Olit = olla imperfektissä, siis pluskvamperfekti.",
+   "hint": "olit vai olet?"
+  },
+  {
+   "id": "q10",
+   "q": "Missä muodossa on ”ei ole piiloutunut”?",
+   "a": [
+    "yks. 3. p. perfekti, kielteinen",
+    "yks. 3. p. imperfekti, kielteinen",
+    "passiivi perfekti, kielteinen",
+    "yks. 3. p. pluskvamperfekti, kielteinen"
+   ],
+   "explain": "Hän ei ole piiloutunut: kielteinen perfekti.",
+   "hint": "ei ole + verbi"
+  },
+  {
+   "id": "q11",
+   "q": "Missä muodossa on ”on kuultu”?",
+   "a": [
+    "passiivi perfekti",
+    "yks. 3. p. perfekti",
+    "passiivi imperfekti",
+    "passiivi preesens"
+   ],
+   "explain": "Kuultu on passiivin muoto, ja on tekee siitä perfektin.",
+   "hint": "Kuka kuuli? Ei tiedetä."
+  },
+  {
+   "id": "q12",
+   "q": "Missä muodossa on ”katselin”?",
+   "a": [
+    "yks. 1. p. imperfekti",
+    "yks. 1. p. preesens",
+    "yks. 2. p. imperfekti",
+    "yks. 1. p. perfekti"
+   ],
+   "explain": "Minä katselin: mennyttä aikaa.",
+   "hint": "Minä …"
+  },
+  {
+   "id": "q13",
+   "q": "Missä muodossa on ”ei puhuttu”?",
+   "a": [
+    "passiivi imperfekti, kielteinen",
+    "passiivi preesens, kielteinen",
+    "yks. 3. p. imperfekti, kielteinen",
+    "passiivi perfekti, kielteinen"
+   ],
+   "explain": "Ei puhuttu = kielteinen passiivin imperfekti (myönteinen: puhuttiin).",
+   "hint": "Myönteinen olisi ”puhuttiin”."
+  },
+  {
+   "id": "q14",
+   "q": "”Olimme nähneet pelivideoita.” Missä aikamuodossa verbi on?",
+   "a": [
+    "pluskvamperfekti",
+    "perfekti",
+    "imperfekti",
+    "preesens"
+   ],
+   "explain": "Olimme = olla imperfektissä + nähneet.",
+   "hint": "olimme + verbi"
+  },
+  {
+   "id": "q15",
+   "q": "”Serkkuni on oppinut aina uudet pelit nopeasti.” Missä aikamuodossa?",
+   "a": [
+    "perfekti",
+    "pluskvamperfekti",
+    "imperfekti",
+    "preesens"
+   ],
+   "explain": "On oppinut = perfekti.",
+   "hint": "on + verbi"
+  },
+  {
+   "id": "q16",
+   "q": "”Ehkä me jo illalla pelaamme kuin ammattilaiset.” Missä aikamuodossa?",
+   "a": [
+    "preesens",
+    "imperfekti",
+    "perfekti",
+    "pluskvamperfekti"
+   ],
+   "explain": "Preesens voi ilmaista myös tulevaa.",
+   "hint": "Illalla = tulevaisuudessa."
+  },
+  {
+   "id": "q17",
+   "q": "”Minä en ymmärtänyt kaikkia sääntöjä.” Missä aikamuodossa?",
+   "a": [
+    "imperfekti",
+    "preesens",
+    "perfekti",
+    "pluskvamperfekti"
+   ],
+   "explain": "En ymmärtänyt = kielteinen imperfekti.",
+   "hint": "Ei olla-verbiä."
+  },
+  {
+   "id": "q18",
+   "q": "Mikä on ”keskittyä”-verbin yks. 1. p. kielteinen preesens?",
+   "a": [
+    "en keskity",
+    "en keskittynyt",
+    "en keskittyä",
+    "en ole keskittynyt"
+   ],
+   "explain": "Kielteisessä preesensissä: en + verbin vartalo (keskity).",
+   "hint": "Tapahtuu nyt."
+  },
+  {
+   "id": "q19",
+   "q": "Mikä on ”pelata”-verbin mon. 1. p. perfekti?",
+   "a": [
+    "olemme pelanneet",
+    "olemme pelannut",
+    "olimme pelanneet",
+    "pelasimme"
+   ],
+   "explain": "Monikossa pääverbi on monikossa: pelanneet.",
+   "hint": "Me olemme …"
+  },
+  {
+   "id": "q20",
+   "q": "Mikä on ”voida”-verbin passiivin pluskvamperfekti?",
+   "a": [
+    "oli voitu",
+    "on voitu",
+    "voitiin",
+    "olimme voineet"
+   ],
+   "explain": "Pluskvamperfekti: oli + passiivin muoto voitu.",
+   "hint": "oli + …"
+  },
+  {
+   "id": "q21",
+   "q": "Mikä on ”mennä”-verbin passiivin perfekti?",
+   "a": [
+    "on menty",
+    "mentiin",
+    "oli menty",
+    "menee"
+   ],
+   "explain": "Perfekti: on + menty.",
+   "hint": "on + …"
+  },
+  {
+   "id": "q22",
+   "q": "Mikä on ”herätä”-verbin passiivin imperfekti?",
+   "a": [
+    "herättiin",
+    "herätään",
+    "on herätty",
+    "heräsi"
+   ],
+   "explain": "Herätä: herätään (preesens), herättiin (imperfekti).",
+   "hint": "Mennyttä aikaa, tekijä ei näy."
+  },
+  {
+   "id": "q23",
+   "q": "Mikä on ”kadota”-verbin yks. 1. p. pluskvamperfekti?",
+   "a": [
+    "olin kadonnut",
+    "olen kadonnut",
+    "katosin",
+    "olin kadota"
+   ],
+   "explain": "Olin + kadonnut.",
+   "hint": "Minä olin …"
+  },
+  {
+   "id": "q24",
+   "q": "Mikä on ”Sinä sait postista paketin” kielteisenä?",
+   "a": [
+    "Sinä et saanut postista pakettia.",
+    "Sinä et saa postista pakettia.",
+    "Sinä et saanut postista paketin.",
+    "Sinä et ole saanut postista pakettia."
+   ],
+   "explain": "Aikamuoto pysyy imperfektinä, ja kielteisessä lauseessa paketin muuttuu muotoon pakettia.",
+   "hint": "Säilytä aikamuoto."
+  },
+  {
+   "id": "q25",
+   "q": "Mikä on ”Ne menee leffaan” yleiskielellä?",
+   "a": [
+    "He menevät elokuviin.",
+    "Ne menevät leffaan.",
+    "He menee elokuviin.",
+    "Hän menee elokuviin."
+   ],
+   "explain": "Yleiskielessä ihmisistä puhutaan he, ja verbi on monikossa: menevät.",
+   "hint": "Ihmisistä: he."
+  },
+  {
+   "id": "q26",
+   "q": "Mikä on ”Illalla me mennään pihalle” yleiskielellä?",
+   "a": [
+    "Illalla menemme pihalle.",
+    "Illalla me mennään pihalle.",
+    "Illalla mennään me pihalle.",
+    "Illalla menimme pihalle."
+   ],
+   "explain": "Me + menemme. ”Me mennään” on puhekieltä.",
+   "hint": "Me …mme"
+  }
+ ],
+ "translations": [
+  {
+   "id": "t01",
+   "fi": "keskittyä: yks. 1. p. preesens, kielteinen",
+   "en": "en keskity"
+  },
+  {
+   "id": "t02",
+   "fi": "keskittyä: yks. 1. p. imperfekti, kielteinen",
+   "en": "en keskittynyt"
+  },
+  {
+   "id": "t03",
+   "fi": "keskittyä: yks. 3. p. preesens, kielteinen",
+   "en": "ei keskity"
+  },
+  {
+   "id": "t04",
+   "fi": "keskittyä: yks. 3. p. imperfekti, kielteinen",
+   "en": "ei keskittynyt"
+  },
+  {
+   "id": "t05",
+   "fi": "keskittyä: mon. 1. p. preesens, kielteinen",
+   "en": "emme keskity"
+  },
+  {
+   "id": "t06",
+   "fi": "keskittyä: mon. 1. p. imperfekti, kielteinen",
+   "en": "emme keskittyneet"
+  },
+  {
+   "id": "t07",
+   "fi": "keskittyä: mon. 3. p. preesens, kielteinen",
+   "en": "eivät keskity"
+  },
+  {
+   "id": "t08",
+   "fi": "keskittyä: mon. 3. p. imperfekti, kielteinen",
+   "en": "eivät keskittyneet"
+  },
+  {
+   "id": "t09",
+   "fi": "keskittyä: passiivi preesens, kielteinen",
+   "en": "ei keskitytä"
+  },
+  {
+   "id": "t10",
+   "fi": "keskittyä: passiivi imperfekti, kielteinen",
+   "en": "ei keskitytty"
+  },
+  {
+   "id": "t11",
+   "fi": "pelata: yks. 1. p. perfekti",
+   "en": "olen pelannut"
+  },
+  {
+   "id": "t12",
+   "fi": "pelata: yks. 1. p. perfekti, kielteinen",
+   "en": "en ole pelannut"
+  },
+  {
+   "id": "t13",
+   "fi": "pelata: yks. 3. p. perfekti",
+   "en": "on pelannut"
+  },
+  {
+   "id": "t14",
+   "fi": "pelata: yks. 3. p. perfekti, kielteinen",
+   "en": "ei ole pelannut"
+  },
+  {
+   "id": "t15",
+   "fi": "pelata: mon. 2. p. perfekti",
+   "en": "olette pelanneet"
+  },
+  {
+   "id": "t16",
+   "fi": "pelata: mon. 2. p. perfekti, kielteinen",
+   "en": "ette ole pelanneet"
+  },
+  {
+   "id": "t17",
+   "fi": "pelata: mon. 3. p. perfekti",
+   "en": "ovat pelanneet"
+  },
+  {
+   "id": "t18",
+   "fi": "pelata: mon. 3. p. perfekti, kielteinen",
+   "en": "eivät ole pelanneet"
+  },
+  {
+   "id": "t19",
+   "fi": "pelata: passiivi perfekti",
+   "en": "on pelattu"
+  },
+  {
+   "id": "t20",
+   "fi": "pelata: passiivi perfekti, kielteinen",
+   "en": "ei ole pelattu"
+  },
+  {
+   "id": "t21",
+   "fi": "voida: yks. 2. p. pluskvamperfekti",
+   "en": "olit voinut"
+  },
+  {
+   "id": "t22",
+   "fi": "voida: yks. 2. p. pluskvamperfekti, kielteinen",
+   "en": "et ollut voinut"
+  },
+  {
+   "id": "t23",
+   "fi": "voida: mon. 1. p. pluskvamperfekti",
+   "en": "olimme voineet"
+  },
+  {
+   "id": "t24",
+   "fi": "voida: mon. 1. p. pluskvamperfekti, kielteinen",
+   "en": "emme olleet voineet"
+  },
+  {
+   "id": "t25",
+   "fi": "voida: mon. 3. p. pluskvamperfekti",
+   "en": "olivat voineet"
+  },
+  {
+   "id": "t26",
+   "fi": "voida: mon. 3. p. pluskvamperfekti, kielteinen",
+   "en": "eivät olleet voineet"
+  },
+  {
+   "id": "t27",
+   "fi": "voida: passiivi pluskvamperfekti",
+   "en": "oli voitu"
+  },
+  {
+   "id": "t28",
+   "fi": "voida: passiivi pluskvamperfekti, kielteinen",
+   "en": "ei ollut voitu"
+  },
+  {
+   "id": "t29",
+   "fi": "Mikä on verbin perusmuoto? ei onnistu",
+   "en": "onnistua"
+  },
+  {
+   "id": "t30",
+   "fi": "Mikä on verbin perusmuoto? lopetti",
+   "en": "lopettaa"
+  },
+  {
+   "id": "t31",
+   "fi": "Mikä on verbin perusmuoto? osallistut",
+   "en": "osallistua"
+  },
+  {
+   "id": "t32",
+   "fi": "Mikä on verbin perusmuoto? tarvitsin",
+   "en": "tarvita"
+  },
+  {
+   "id": "t33",
+   "fi": "Mikä on verbin perusmuoto? on vienyt",
+   "en": "viedä"
+  },
+  {
+   "id": "t34",
+   "fi": "Mikä on verbin perusmuoto? oli myyty",
+   "en": "myydä"
+  },
+  {
+   "id": "t35",
+   "fi": "Mikä on verbin perusmuoto? ahkeroi",
+   "en": "ahkeroida"
+  },
+  {
+   "id": "t36",
+   "fi": "Mikä on verbin perusmuoto? et ilahdu",
+   "en": "ilahtua"
+  },
+  {
+   "id": "t37",
+   "fi": "Mikä on verbin perusmuoto? voitin",
+   "en": "voittaa"
+  },
+  {
+   "id": "t38",
+   "fi": "Mikä on verbin perusmuoto? olemme syöneet",
+   "en": "syödä"
+  },
+  {
+   "id": "t39",
+   "fi": "Mikä on verbin perusmuoto? tuotiin",
+   "en": "tuoda"
+  },
+  {
+   "id": "t40",
+   "fi": "Mikä on verbin perusmuoto? olivat tavanneet",
+   "en": "tavata"
+  },
+  {
+   "id": "t41",
+   "fi": "Mikä on verbin perusmuoto? valitset",
+   "en": "valita"
+  },
+  {
+   "id": "t42",
+   "fi": "Mikä on verbin perusmuoto? ette saaneet",
+   "en": "saada"
+  },
+  {
+   "id": "t43",
+   "fi": "heittää: yks. 3. p. imperfekti",
+   "en": "heitti"
+  },
+  {
+   "id": "t44",
+   "fi": "viedä: mon. 2. p. perfekti",
+   "en": "olette vieneet"
+  },
+  {
+   "id": "t45",
+   "fi": "nousta: mon. 1. p. preesens",
+   "en": "nousemme"
+  },
+  {
+   "id": "t46",
+   "fi": "herätä: passiivi, imperfekti",
+   "en": "herättiin"
+  },
+  {
+   "id": "t47",
+   "fi": "kadota: yks. 1. p. pluskvamperfekti",
+   "en": "olin kadonnut"
+  },
+  {
+   "id": "t48",
+   "fi": "häiritä: mon. 3. p. perfekti",
+   "en": "ovat häirinneet"
+  },
+  {
+   "id": "t49",
+   "fi": "vaieta: yks. 2. p. pluskvamperfekti",
+   "en": "olit vaiennut"
+  },
+  {
+   "id": "t50",
+   "fi": "mennä: passiivi, perfekti",
+   "en": "on menty"
+  },
+  {
+   "id": "t51",
+   "fi": "keksiä: mon. 1. p. perfekti",
+   "en": "olemme keksineet"
+  },
+  {
+   "id": "t52",
+   "fi": "ostaa: yks. 1. p. imperfekti, kielteinen",
+   "en": "en ostanut"
+  },
+  {
+   "id": "t53",
+   "fi": "tutkia: passiivi, pluskvamperfekti",
+   "en": "oli tutkittu"
+  },
+  {
+   "id": "t54",
+   "fi": "mainostaa: mon. 3. p. preesens",
+   "en": "mainostavat"
+  },
+  {
+   "id": "t55",
+   "fi": "juosta: yks. 2. p. preesens",
+   "en": "juokset"
+  },
+  {
+   "id": "t56",
+   "fi": "nauraa: mon. 3. p. imperfekti",
+   "en": "nauroivat"
+  },
+  {
+   "id": "t57",
+   "fi": "uida: passiivi, perfekti",
+   "en": "on uitu"
+  },
+  {
+   "id": "t58",
+   "fi": "olla: yks. 1. p. pluskvamperfekti",
+   "en": "olin ollut"
+  },
+  {
+   "id": "t59",
+   "fi": "Täydennä olla-verbi (preesens): Äiti ___ pelifirman johtaja.",
+   "en": "on"
+  },
+  {
+   "id": "t60",
+   "fi": "Täydennä olla-verbi (perfekti): Hän ___ töissä firmassa jo monta vuotta.",
+   "en": "on ollut"
+  },
+  {
+   "id": "t61",
+   "fi": "Täydennä olla-verbi (imperfekti): Me ___ kerran kaverini kanssa testaamassa pelejä.",
+   "en": "olimme"
+  },
+  {
+   "id": "t62",
+   "fi": "Täydennä olla-verbi (preesens): Ne ___ liikesalaisuuksia.",
+   "en": "ovat"
+  },
+  {
+   "id": "t63",
+   "fi": "Täydennä olla-verbi (perfekti): Minä ___ utelias.",
+   "en": "olen ollut"
+  },
+  {
+   "id": "t64",
+   "fi": "Lisää matkustaa-verbi (preesens): Hän ___ Ranskaan.",
+   "en": "matkustaa"
+  },
+  {
+   "id": "t65",
+   "fi": "Lisää matkustaa-verbi (imperfekti): Sinä ___ kesällä Ruotsiin.",
+   "en": "matkustit"
+  },
+  {
+   "id": "t66",
+   "fi": "Lisää matkustaa-verbi (perfekti): Me ___ paljon Suomessa.",
+   "en": "olemme matkustaneet"
+  },
+  {
+   "id": "t67",
+   "fi": "Lisää matkustaa-verbi (pluskvamperfekti): Te ___ koko yön.",
+   "en": "olitte matkustaneet"
+  },
+  {
+   "id": "t68",
+   "fi": "Muuta kielteiseksi: Avaan suuren laatikon.",
+   "en": "En avaa suurta laatikkoa."
+  },
+  {
+   "id": "t69",
+   "fi": "Muuta kielteiseksi: Sinä sait postista paketin.",
+   "en": "Sinä et saanut postista pakettia."
+  },
+  {
+   "id": "t70",
+   "fi": "Muuta kielteiseksi: Olemme odottaneet pakettia.",
+   "en": "Emme ole odottaneet pakettia."
+  },
+  {
+   "id": "t71",
+   "fi": "Muuta kielteiseksi: He olivat tilanneet tavaroita nettikaupoista.",
+   "en": "He eivät olleet tilanneet tavaroita nettikaupoista."
+  },
+  {
+   "id": "t72",
+   "fi": "Muuta kielteiseksi: Te ihmettelitte sekaannusta.",
+   "en": "Te ette ihmetelleet sekaannusta."
+  },
+  {
+   "id": "t73",
+   "fi": "Muuta kielteiseksi: Lähdin risteilylle Turusta.",
+   "en": "En lähtenyt risteilylle Turusta."
+  },
+  {
+   "id": "t74",
+   "fi": "Muuta kielteiseksi: Olet oppinut tervehtimään ruotsiksi.",
+   "en": "Et ole oppinut tervehtimään ruotsiksi."
+  },
+  {
+   "id": "t75",
+   "fi": "Muuta kielteiseksi: Me ostamme karkkia.",
+   "en": "Me emme osta karkkia."
+  },
+  {
+   "id": "t76",
+   "fi": "Muuta kielteiseksi: Te olitte syömässä buffetissa.",
+   "en": "Te ette olleet syömässä buffetissa."
+  },
+  {
+   "id": "t77",
+   "fi": "Kirjoita yleiskielellä: Illalla me mennään pihalle.",
+   "en": "Illalla menemme pihalle."
+  },
+  {
+   "id": "t78",
+   "fi": "Kirjoita yleiskielellä: Ne menee leffaan.",
+   "en": "He menevät elokuviin."
+  },
+  {
+   "id": "t79",
+   "fi": "Kirjoita yleiskielellä: Pikkusisko haluis mukaan.",
+   "en": "Pikkusisko haluaisi mukaan."
+  },
+  {
+   "id": "t80",
+   "fi": "Kirjoita yleiskielellä: Onneks sen kaverit soittaa.",
+   "en": "Onneksi hänen kaverinsa soittavat."
+  },
+  {
+   "id": "t81",
+   "fi": "Kirjoita yleiskielellä: Mä oon omien kavereiden kaa.",
+   "en": "Minä olen omien kavereideni kanssa."
+  },
+  {
+   "id": "t82",
+   "fi": "Kirjoita yleiskielellä: Huomenna meen pikkusiskon kaa puistoon.",
+   "en": "Huomenna menen pikkusiskon kanssa puistoon."
+  }
+ ],
+ "words": [
+  {
+   "title": "Verbin käsitteet",
+   "items": [
+    [
+     "tekemistä, olemista tai tapahtumista",
+     "Mitä verbit ilmaisevat?"
+    ],
+    [
+     "ajattelen verbin eteen sanan täytyy",
+     "Miten löydät verbin perusmuodon?"
+    ],
+    [
+     "kuka tekee",
+     "Mitä verbin persoonapääte kertoo?"
+    ],
+    [
+     "yks. 1.–3. p., mon. 1.–3. p. ja passiivi",
+     "Mitkä ovat verbin persoonamuodot?"
+    ],
+    [
+     "passiivi",
+     "Mikä persoonamuoto ei kerro, kuka tekee?"
+    ],
+    [
+     "en, et, ei, emme, ette, eivät",
+     "Mitkä ovat kieltosanat?"
+    ],
+    [
+     "preesens, imperfekti, perfekti ja pluskvamperfekti",
+     "Mitkä ovat verbin neljä aikamuotoa?"
+    ],
+    [
+     "nykyaikaa ja tulevaisuutta",
+     "Mitä preesens ilmaisee?"
+    ],
+    [
+     "mennyttä aikaa",
+     "Mitä imperfekti ilmaisee?"
+    ],
+    [
+     "tekemistä, joka on alkanut aiemmin ja voi jatkua yhä",
+     "Mitä perfekti ilmaisee?"
+    ],
+    [
+     "olla-verbi preesensissä + pääverbi: on lähtenyt",
+     "Miten perfekti muodostetaan?"
+    ],
+    [
+     "jotain oli tapahtunut menneisyydessä",
+     "Mitä pluskvamperfekti ilmaisee?"
+    ],
+    [
+     "olla-verbi imperfektissä + pääverbi: oli lähtenyt",
+     "Miten pluskvamperfekti muodostetaan?"
+    ]
+   ]
+  },
+  {
+   "title": "Riimi lähtee matkalle: aikamuodot",
+   "items": [
+    [
+     "preesens",
+     "Riimi lähtee matkalle. Mikä aikamuoto?"
+    ],
+    [
+     "imperfekti",
+     "Riimi lähti matkalle. Mikä aikamuoto?"
+    ],
+    [
+     "perfekti",
+     "Riimi on lähtenyt matkalle. Mikä aikamuoto?"
+    ],
+    [
+     "pluskvamperfekti",
+     "Riimi oli lähtenyt matkalle. Mikä aikamuoto?"
+    ],
+    [
+     "imperfekti",
+     "Murre ei lähtenyt matkalle. Mikä aikamuoto?"
+    ],
+    [
+     "perfekti",
+     "Murre ei ole lähtenyt matkalle. Mikä aikamuoto?"
+    ]
+   ]
+  }
+ ]
+}
