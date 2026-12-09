@@ -1,0 +1,822 @@
+{
+ "id": "2026-12-unto-environment-water",
+ "child": "unto",
+ "subject": "Ympäristöoppi",
+ "title": "Tutkimusretki rannalle",
+ "date": "2026-12-10",
+ "prompts": {
+  "learn": "Muistatko?",
+  "write": "Kirjoita vastaus:"
+ },
+ "labels": [
+  "Käsitteet",
+  "Kysymykset"
+ ],
+ "modes": {
+  "learn": {
+   "d": "Kysymyskortit: mieti vastaus, katso ja kerro osasitko."
+  },
+  "write": {
+   "d": "Kirjoita vastaus itse. Tekoälyopettaja katsoo pidemmät vastaukset."
+  },
+  "words": {
+   "t": "Käsitelista",
+   "d": "Kaikki käsitteet, vastaukset piilossa."
+  }
+ },
+ "scope": [
+  "Pisara-kirja s. 26–51 ja vihkon muistiinpanot",
+  "9 Ilman vettä ei olisi elämää: pohjavesi, pintavesi, merivesi",
+  "10 Retki rannalle: tutkimusvälineet ja kasvien tuntomerkit",
+  "11 Rannan kasvit ja vesikasvit: paju, tervaleppä, järviruoko, lumme, ulpukka, osmankäämi, ahvenvita, vesirutto",
+  "12 Kalan rakenne ja lisääntyminen, Suomen kaloja",
+  "13 Vesilinnut: sopeutuminen, sinisorsa, silkkiuikku ja muita vesien lintuja",
+  "14 Vesien nisäkkäät: majava, piisami, saukko, saimaannorppa, harmaahylje",
+  "15 Selkärangattomat: rapu, simpukat, kotilo, hyönteiset ja niiden elämän vaiheet",
+  "16 Vesien suojelu: rehevöityminen, lannoitteet, sinilevä, jätevesien puhdistus"
+ ],
+ "quiz": [
+  {
+   "id": "q01",
+   "q": "Millä kasvit saavat vettä maasta?",
+   "a": [
+    "Juurillaan",
+    "Lehdillään",
+    "Kukillaan",
+    "Varrellaan"
+   ],
+   "explain": "Kasvit ottavat vettä maasta juurien avulla.",
+   "hint": "Mikä kasvin osa on maan alla?"
+  },
+  {
+   "id": "q02",
+   "q": "Mikä vesi on suolaista?",
+   "a": [
+    "Merivesi",
+    "Järvivesi",
+    "Pohjavesi",
+    "Sadevesi"
+   ],
+   "explain": "Merivesi on suolaista, eikä sitä voi juoda.",
+   "hint": "Missä vettä on maapallolla eniten?"
+  },
+  {
+   "id": "q03",
+   "q": "Mitä vettä on kaivoissa ja lähteissä?",
+   "a": [
+    "Pohjavettä",
+    "Pintavettä",
+    "Merivettä",
+    "Jätevettä"
+   ],
+   "explain": "Sadevesi imeytyy syvälle maahan, puhdistuu ja siitä tulee pohjavettä.",
+   "hint": "Se on syvällä maan alla."
+  },
+  {
+   "id": "q04",
+   "q": "Mitä retkellä ei saa tehdä kasveille?",
+   "a": [
+    "Maistaa",
+    "Katsella",
+    "Haistaa",
+    "Tunnustella"
+   ],
+   "explain": "Kasvit voivat olla myrkyllisiä, joten niitä ei maisteta.",
+   "hint": "Yksi aisteista on vaarallinen."
+  },
+  {
+   "id": "q05",
+   "q": "Mikä kasvi kasvaa kokonaan veden alla?",
+   "a": [
+    "Ahvenvita",
+    "Lumme",
+    "Paju",
+    "Järviruoko"
+   ],
+   "explain": "Ahvenvita kasvaa upoksissa, ja vesi kannattelee sen taipuisaa vartta.",
+   "hint": "Kalanpoikaset piiloutuvat sen keskelle."
+  },
+  {
+   "id": "q06",
+   "q": "Minkä kasvin pyöreät lehdet kelluvat ja kukka on valkoinen?",
+   "a": [
+    "Lumme",
+    "Ulpukka",
+    "Osmankäämi",
+    "Tervaleppä"
+   ],
+   "explain": "Lumpeella on valkoinen kukka, ulpukalla keltainen.",
+   "hint": "Ulpukan kukka on keltainen."
+  },
+  {
+   "id": "q07",
+   "q": "Mikä on ruovikko?",
+   "a": [
+    "Paikka, jossa kasvaa paljon järviruokoja",
+    "Majavan pesä",
+    "Kalojen kutupaikka",
+    "Pajupensas"
+   ],
+   "explain": "Ruovikossa monet linnut, kuten silkkiuikku, pesivät suojassa.",
+   "hint": "Sana muistuttaa kasvin nimeä."
+  },
+  {
+   "id": "q08",
+   "q": "Millä kala hengittää?",
+   "a": [
+    "Kiduksilla",
+    "Keuhkoilla",
+    "Uimarakolla",
+    "Kylkiviivalla"
+   ],
+   "explain": "Kalat saavat happea vedestä kiduksilla.",
+   "hint": "Ihminen hengittää keuhkoilla, kala jollakin muulla."
+  },
+  {
+   "id": "q09",
+   "q": "Mihin kala tarvitsee uimarakkoa?",
+   "a": [
+    "Säätelemään, kuinka syvällä se ui",
+    "Hengittämiseen",
+    "Ruoan sulattamiseen",
+    "Näkemiseen"
+   ],
+   "explain": "Mitä enemmän uimarakossa on ilmaa, sitä lähemmäs pintaa kala nousee.",
+   "hint": "Siinä on ilmaa."
+  },
+  {
+   "id": "q10",
+   "q": "Millä kala aistii veden liikkeitä?",
+   "a": [
+    "Kylkiviivalla",
+    "Evillä",
+    "Suomuilla",
+    "Kiduksilla"
+   ],
+   "explain": "Kylkiviiva kulkee kalan kyljessä ja aistii veden liikkeet.",
+   "hint": "Katso kalan kylkeä."
+  },
+  {
+   "id": "q11",
+   "q": "Miten kalat lisääntyvät?",
+   "a": [
+    "Kutemalla",
+    "Synnyttämällä eläviä poikasia",
+    "Munimalla pesään",
+    "Jakautumalla"
+   ],
+   "explain": "Naaras laskee mätimunia veteen ja koiras laskee niiden päälle maitia.",
+   "hint": "Mätiä ja maitia."
+  },
+  {
+   "id": "q12",
+   "q": "Mikä kala on kaislikossa viihtyvä petokala?",
+   "a": [
+    "Hauki",
+    "Särki",
+    "Silakka",
+    "Muikku"
+   ],
+   "explain": "Hauki syöksyy kaislikosta nopeasti saaliinsa kimppuun.",
+   "hint": "Sillä on pitkä kuono ja terävät hampaat."
+  },
+  {
+   "id": "q13",
+   "q": "Mitä kalaa pyydetään Suomessa eniten?",
+   "a": [
+    "Silakkaa",
+    "Lohta",
+    "Ahventa",
+    "Madetta"
+   ],
+   "explain": "Silakkaa pyydetään enemmän kuin muita kaloja yhteensä.",
+   "hint": "Se elää Itämeressä."
+  },
+  {
+   "id": "q14",
+   "q": "Miksi vesilintujen höyhenet eivät kastu?",
+   "a": [
+    "Linnut levittävät niihin rasvaa nokallaan",
+    "Höyhenet ovat muovia",
+    "Linnut kuivaavat ne aurinkoon",
+    "Vesilinnuilla ei ole höyheniä"
+   ],
+   "explain": "Rasva hylkii vettä, joten vesi ei pääse linnun iholle.",
+   "hint": "Rasva ja vesi eivät sekoitu."
+  },
+  {
+   "id": "q15",
+   "q": "Mikä lintu sukeltaa ja kuljettaa poikasia selässään?",
+   "a": [
+    "Silkkiuikku",
+    "Sinisorsa",
+    "Kurki",
+    "Naurulokki"
+   ],
+   "explain": "Silkkiuikku sukeltaa nopeasti ja pyydystää kaloja terävällä nokallaan.",
+   "hint": "Sillä on korvatöyhdöt."
+  },
+  {
+   "id": "q16",
+   "q": "Miksi sinisorsa ei sukella kokonaan veden alle?",
+   "a": [
+    "Se on kevyt, ja vesi kannattelee sitä",
+    "Se pelkää vettä",
+    "Sillä ei ole räpylöitä",
+    "Se syö vain leipää"
+   ],
+   "explain": "Sinisorsa ruokailee matalassa vedessä ja nyppii kasveja pohjasta.",
+   "hint": "Mieti sorsan painoa."
+  },
+  {
+   "id": "q17",
+   "q": "Millä nisäkkäät hengittävät?",
+   "a": [
+    "Keuhkoilla",
+    "Kiduksilla",
+    "Iholla",
+    "Kylkiviivalla"
+   ],
+   "explain": "Siksi sukeltavien nisäkkäiden täytyy välillä nousta pintaan.",
+   "hint": "Samalla tavalla kuin sinä."
+  },
+  {
+   "id": "q18",
+   "q": "Miksi majava rakentaa padon?",
+   "a": [
+    "Jotta veden pinta nousee ja syntyy lampi",
+    "Jotta se voi kalastaa",
+    "Jotta talvi ei tule",
+    "Jotta se voi nukkua padolla"
+   ],
+   "explain": "Lammen keskelle tehtyyn pesään pääsee vain sukeltamalla, joten pedot eivät pääse sinne.",
+   "hint": "Pato pidättää vettä."
+  },
+  {
+   "id": "q19",
+   "q": "Mikä hylje elää vain Suomessa, Saimaalla?",
+   "a": [
+    "Saimaannorppa",
+    "Harmaahylje",
+    "Saukko",
+    "Piisami"
+   ],
+   "explain": "Saimaannorppia on vain noin 300, ja ne ovat uhanalaisia.",
+   "hint": "Nimessä on järven nimi."
+  },
+  {
+   "id": "q20",
+   "q": "Mikä seuraavista on selkärangaton?",
+   "a": [
+    "Rapu",
+    "Kala",
+    "Lintu",
+    "Majava"
+   ],
+   "explain": "Selkärangattomilla ei ole luita. Rapua suojaa kova kuori.",
+   "hint": "Kenellä ei ole luita?"
+  },
+  {
+   "id": "q21",
+   "q": "Montako jalkaa hyönteisellä on?",
+   "a": [
+    "Kuusi",
+    "Neljä",
+    "Kahdeksan",
+    "Kymmenen"
+   ],
+   "explain": "Hyönteisellä on kuusi jalkaa ja neljä siipeä. Hämähäkillä on kahdeksan jalkaa.",
+   "hint": "Hämähäkillä on kaksi enemmän."
+  },
+  {
+   "id": "q22",
+   "q": "Missä järjestyksessä hyönteisen elämän vaiheet menevät?",
+   "a": [
+    "Muna, toukka, kotelo, aikuinen",
+    "Toukka, muna, aikuinen, kotelo",
+    "Muna, kotelo, toukka, aikuinen",
+    "Kotelo, muna, toukka, aikuinen"
+   ],
+   "explain": "Perhonen kuoriutuu munasta toukaksi, koteloituu ja tulee kotelosta aikuiseksi.",
+   "hint": "Kaikki alkaa munasta."
+  },
+  {
+   "id": "q23",
+   "q": "Mikä tekee järvestä rehevöityneen?",
+   "a": [
+    "Pelloilta valuvat lannoitteet ja jätevedet",
+    "Sadevesi",
+    "Kalat",
+    "Jää"
+   ],
+   "explain": "Lannoitteet ja jätevedet lisäävät levien ja vesikasvien kasvua.",
+   "hint": "Niitä käytetään pelloilla, jotta kasvit kasvaisivat."
+  },
+  {
+   "id": "q24",
+   "q": "Miksi sinilevä on vaarallista?",
+   "a": [
+    "Se on usein myrkyllistä",
+    "Se on liian kylmää",
+    "Se syö kaloja",
+    "Se tekee vedestä suolaista"
+   ],
+   "explain": "Jos sinilevää on paljon, vedessä ei saa uida.",
+   "hint": "Älä ui siinä."
+  },
+  {
+   "id": "q25",
+   "q": "Minne kodin jätevesi menee?",
+   "a": [
+    "Jätevedenpuhdistamolle",
+    "Suoraan juomavedeksi",
+    "Pellolle",
+    "Kaivoon"
+   ],
+   "explain": "Puhdistamolla jätevedestä poistetaan suurin osa haitallisista aineista.",
+   "hint": "Se puhdistetaan ennen kuin se lasketaan järveen tai mereen."
+  }
+ ],
+ "translations": [
+  {
+   "id": "t01",
+   "fi": "Miten pohjavettä syntyy?",
+   "en": "Sadevesi imeytyy maakerrosten läpi syvälle maahan ja puhdistuu."
+  },
+  {
+   "id": "t02",
+   "fi": "Miten järvivesi ja merivesi eroavat toisistaan?",
+   "en": "Merivesi on suolaista, eikä sitä voi juoda. Järvivesi ei ole suolaista."
+  },
+  {
+   "id": "t03",
+   "fi": "Miten vettä poistuu ihmisestä?",
+   "en": "Virtsan, hien ja hengityksen mukana."
+  },
+  {
+   "id": "t04",
+   "fi": "Joel painaa 30 kg. Kuinka monta kiloa Joelissa on vettä? Jaa paino viidellä ja kerro kolmella.",
+   "en": "18 kg"
+  },
+  {
+   "id": "t05",
+   "fi": "Luettele kolme kasvin tuntomerkkiä.",
+   "en": "Lehden muoto, kukan väri ja kasvin koko."
+  },
+  {
+   "id": "t06",
+   "fi": "Mitä hyötyä eläimille on vedessä kasvavista kasveista?",
+   "en": "Ne antavat suojaa ja ruokaa. Linnut pesivät ruovikossa, ja kalanpoikaset ovat suojassa ahvenvitojen keskellä."
+  },
+  {
+   "id": "t07",
+   "fi": "Miksi lumpeen lehdet kelluvat pinnalla?",
+   "en": "Vesi kannattelee lehtiä."
+  },
+  {
+   "id": "t08",
+   "fi": "Miksi ahvenvita ei tarvitse jäykkää vartta?",
+   "en": "Koska vesi kannattelee sitä."
+  },
+  {
+   "id": "t09",
+   "fi": "Luettele kalan osia, joita ihmisellä ei ole.",
+   "en": "Kidukset, evät, suomut, kylkiviiva ja uimarakko."
+  },
+  {
+   "id": "t10",
+   "fi": "Miksi kalat eivät voi elää kuivalla maalla?",
+   "en": "Kala hengittää kiduksilla ja saa happea vain vedestä."
+  },
+  {
+   "id": "t11",
+   "fi": "Miten kalat lisääntyvät?",
+   "en": "Kutemalla. Naaras laskee mätimunia veteen, ja koiras laskee niiden päälle maitia. Mätimunan sisällä kehittyy poikanen."
+  },
+  {
+   "id": "t12",
+   "fi": "Miten vesilinnut ovat sopeutuneet elämään vedessä?",
+   "en": "Niillä on räpylät, ja niiden höyhenet eivät kastu, koska linnut levittävät niihin rasvaa."
+  },
+  {
+   "id": "t13",
+   "fi": "Miten sinisorsa ja silkkiuikku eroavat? Kerro kolme asiaa.",
+   "en": "Sinisorsa ei sukella kokonaan, sillä on leveä nokka ja se syö vesikasveja. Silkkiuikku sukeltaa, sillä on terävä nokka ja se syö kaloja."
+  },
+  {
+   "id": "t14",
+   "fi": "Luettele kolme nisäkkäille yhteistä piirrettä.",
+   "en": "Ne synnyttävät eläviä poikasia, imettävät niitä maidolla ja hengittävät keuhkoilla. Useimmilla on karvapeite ja neljä jalkaa."
+  },
+  {
+   "id": "t15",
+   "fi": "Miksi vedessä sukeltelevien nisäkkäiden täytyy nousta välillä pintaan?",
+   "en": "Koska ne hengittävät keuhkoilla."
+  },
+  {
+   "id": "t16",
+   "fi": "Miten majava on sopeutunut elämään vedessä?",
+   "en": "Sillä on räpylät takajaloissa, se sulkee korvat ja sieraimet sukeltaessaan, ja leveä häntä auttaa uimisessa."
+  },
+  {
+   "id": "t17",
+   "fi": "Miksi majavat rakentavat patoja?",
+   "en": "Pato nostaa veden pintaa, ja syntyy lampi. Lampea pitkin on helppo uittaa puita, ja pesään pääsee vain sukeltamalla, joten pedot eivät pääse sinne."
+  },
+  {
+   "id": "t18",
+   "fi": "Mitkä eläinryhmät ovat selkärankaisia?",
+   "en": "Nisäkkäät, linnut, matelijat, sammakot ja kalat."
+  },
+  {
+   "id": "t19",
+   "fi": "Mitä yhteistä on ravulla, simpukalla ja kotilolla?",
+   "en": "Ne ovat selkärangattomia, ja niillä on suojana kova kuori."
+  },
+  {
+   "id": "t20",
+   "fi": "Mikä ei kuulu joukkoon: hyönteinen, rapu, kala, simpukka, hämähäkki? Miksi?",
+   "en": "Kala, koska se on selkärankainen. Muut ovat selkärangattomia."
+  },
+  {
+   "id": "t21",
+   "fi": "Mitkä ovat hyönteisen elämän neljä vaihetta?",
+   "en": "Muna, toukka, kotelo ja aikuinen."
+  },
+  {
+   "id": "t22",
+   "fi": "Mitkä ovat hyönteisten yhteiset tuntomerkit?",
+   "en": "Kuusi jalkaa, neljä siipeä, kaksi silmää ja tuntosarvet."
+  },
+  {
+   "id": "t23",
+   "fi": "Miten perhosen toukka ja aikuinen perhonen eroavat?",
+   "en": "Toukka on pehmeä eikä sillä ole siipiä. Aikuisella perhosella on siivet ja se lentää."
+  },
+  {
+   "id": "t24",
+   "fi": "Mistä vesiin tulee rehevöittäviä aineita?",
+   "en": "Pelloilta valuvista lannoitteista ja jätevesistä."
+  },
+  {
+   "id": "t25",
+   "fi": "Mitä tapahtuu, kun järveen pääsee paljon lannoitteita?",
+   "en": "Levät ja vesikasvit kasvavat paljon, eli vesi rehevöityy. Sinilevä voi estää uimisen."
+  },
+  {
+   "id": "t26",
+   "fi": "Miten voit itse säästää vettä?",
+   "en": "Suljen hanan hampaita pestessä enkä laske vettä turhaan, varsinkaan lämmintä vettä."
+  }
+ ],
+ "words": [
+  {
+   "title": "Vesi (kpl 9)",
+   "items": [
+    [
+     "juurillaan",
+     "Millä kasvit ottavat vettä maasta?"
+    ],
+    [
+     "suolaista",
+     "Millaista merivesi on?"
+    ],
+    [
+     "merissä",
+     "Missä maapallon vettä on eniten?"
+    ],
+    [
+     "pohjavettä",
+     "Mitä vettä kaivoissa ja lähteissä on?"
+    ],
+    [
+     "pintavettä",
+     "Mitä vettä järvien ja jokien vesi on?"
+    ],
+    [
+     "vesilaitoksella",
+     "Missä järvivesi puhdistetaan juomavedeksi?"
+    ]
+   ]
+  },
+  {
+   "title": "Retki rannalle (kpl 10)",
+   "items": [
+    [
+     "luupilla",
+     "Millä voit tutkia hyönteisiä ja hämähäkkejä tarkasti?"
+    ],
+    [
+     "läpinäkyvällä mukilla",
+     "Millä välineellä tutkit veden väriä?"
+    ],
+    [
+     "lämpömittarilla",
+     "Millä mittaat veden lämpötilan?"
+    ],
+    [
+     "maistaa",
+     "Mitä kasveille ei saa tehdä, koska ne voivat olla myrkyllisiä?"
+    ],
+    [
+     "tuntomerkkien",
+     "Minkä avulla kasveja tunnistetaan?"
+    ]
+   ]
+  },
+  {
+   "title": "Rannan kasvit ja vesikasvit (kpl 11)",
+   "items": [
+    [
+     "paju",
+     "Mikä pensas kasvaa kosteilla rannoilla, ja sen kukintoja kutsutaan pajunkissoiksi?"
+    ],
+    [
+     "tervaleppä",
+     "Minkä puun lehdet ovat lähes pyöreät ja lehden kärki kääntynyt sisäänpäin?"
+    ],
+    [
+     "järviruoko",
+     "Mikä korkea kasvi kasvaa matalassa rantavedessä, ja sillä on ontto varsi?"
+    ],
+    [
+     "ruovikko",
+     "Miksi kutsutaan paikkaa, jossa kasvaa paljon järviruokoja?"
+    ],
+    [
+     "lumme",
+     "Minkä vesikasvin suuret, pyöreät lehdet kelluvat, ja sillä on valkoinen kukka?"
+    ],
+    [
+     "pohjamudassa",
+     "Missä lumpeen juuret ovat?"
+    ],
+    [
+     "ulpukka",
+     "Millä vesikasvilla on kelluvat lehdet ja keltainen kukka?"
+    ],
+    [
+     "ahvenvita",
+     "Mikä kasvi kasvaa kokonaan veden alla, ja kalanpoikaset ovat suojassa sen keskellä?"
+    ],
+    [
+     "osmankäämi",
+     "Minkä kasvin kukinto on tummanruskea, samettinen patukka?"
+    ],
+    [
+     "vesirutto",
+     "Mikä vieraslaji voi kasvaa niin tiheästi, ettei siinä voi uida tai veneillä?"
+    ]
+   ]
+  },
+  {
+   "title": "Kalat (kpl 12)",
+   "items": [
+    [
+     "kiduksilla",
+     "Millä kala hengittää?"
+    ],
+    [
+     "evillä",
+     "Millä kala ui ja ohjaa liikkeitään?"
+    ],
+    [
+     "suomut ja lima",
+     "Mitkä suojaavat kalan ihoa?"
+    ],
+    [
+     "kylkiviivalla",
+     "Millä kala aistii veden liikkeitä?"
+    ],
+    [
+     "uimarakon",
+     "Minkä avulla kala säätelee, kuinka syvällä se ui?"
+    ],
+    [
+     "ruodot",
+     "Mitä kalan luita kutsutaan?"
+    ],
+    [
+     "kutu",
+     "Mikä nimi on kalojen lisääntymisellä?"
+    ],
+    [
+     "mätimunia",
+     "Mitä naaraskala laskee veteen kudun aikana?"
+    ],
+    [
+     "maitia",
+     "Mitä koiraskala laskee mätimunien päälle?"
+    ],
+    [
+     "hauki",
+     "Mikä kala on kaislikossa viihtyvä petokala?"
+    ],
+    [
+     "ahven",
+     "Mikä kala elää parvissa, ja sitä saa pilkillä?"
+    ],
+    [
+     "särki",
+     "Mikä kala on monen ensimmäinen saaliskala mato-ongella?"
+    ],
+    [
+     "lohi",
+     "Mikä kala löytää syntymäjokensa hajun perusteella?"
+    ],
+    [
+     "silakka",
+     "Mitä kalaa pyydetään Suomessa eniten?"
+    ],
+    [
+     "made",
+     "Mikä kala liikkuu yöllä, ja sillä on viiksisäie leuan alla?"
+    ],
+    [
+     "rasvaevästä",
+     "Mistä muikun tunnistaa lohikalaksi?"
+    ]
+   ]
+  },
+  {
+   "title": "Vesilinnut (kpl 13)",
+   "items": [
+    [
+     "niissä on rasvaa",
+     "Miksi vesilintujen höyhenet eivät kastu?"
+    ],
+    [
+     "räpylät",
+     "Mitkä vesilintujen jaloissa auttavat uimaan?"
+    ],
+    [
+     "sinisorsa",
+     "Mikä vesilintu ei sukella kokonaan veden alle ja nyppii vesikasveja leveällä nokallaan?"
+    ],
+    [
+     "silkkiuikku",
+     "Mikä lintu sukeltaa, pyydystää kaloja terävällä nokallaan ja kuljettaa poikasia selässään?"
+    ],
+    [
+     "telkkä",
+     "Mikä vesilintu sukeltaa pohjasta hyönteisiä ja simpukoita ja pesii pöntössä?"
+    ],
+    [
+     "harmaalokki",
+     "Mikä lintu pyydystää kaloja syöksymällä ilmasta veteen?"
+    ],
+    [
+     "kalasääski",
+     "Mikä lintu pyydystää kaloja kynsillään, vaikka ei ole vesilintu?"
+    ],
+    [
+     "laulujoutsen",
+     "Mikä iso, pitkäkaulainen lintu päästelee torvimaisia ääniä ja sen nokassa on paljon keltaista?"
+    ],
+    [
+     "haahka",
+     "Minkä Saaristomeren linnun untuvia käytetään peitoissa ja takeissa?"
+    ],
+    [
+     "kuovi",
+     "Mikä kahlaaja tunnetaan erittäin pitkästä, alaspäin kaartuvasta nokasta?"
+    ],
+    [
+     "kurki",
+     "Mikä iso harmaa lintu, jolla on punainen laikku päälaella, muuttaa Espanjaan tai Afrikkaan?"
+    ],
+    [
+     "naurulokki",
+     "Mikä lokki seuraa keväällä peltoa muokkaavia traktoreita?"
+    ]
+   ]
+  },
+  {
+   "title": "Vesien nisäkkäät (kpl 14)",
+   "items": [
+    [
+     "keuhkoilla",
+     "Millä nisäkkäät hengittävät?"
+    ],
+    [
+     "maidolla",
+     "Millä nisäkkäät ruokkivat poikasiaan?"
+    ],
+    [
+     "15",
+     "Kuinka monta minuuttia majava voi olla veden alla hengittämättä?"
+    ],
+    [
+     "padon",
+     "Mitä majava rakentaa puron poikki?"
+    ],
+    [
+     "haapa",
+     "Mikä on majavan suosikkipuu?"
+    ],
+    [
+     "isot ja talttamaiset",
+     "Millaiset hampaat majavalla on?"
+    ],
+    [
+     "veden alla",
+     "Missä majavan pesän sisäänkäynnit ovat?"
+    ],
+    [
+     "piisami",
+     "Mikä iso myyrä kaivaa tunneleita rantaan ja syö vesikasveja ja simpukoita?"
+    ],
+    [
+     "saukko",
+     "Mikä nisäkäs liikkuu vikkelästi maalla ja vedessä ja syö kaloja ja sammakoita?"
+    ],
+    [
+     "saimaannorppa",
+     "Mikä uhanalainen hylje elää vain Saimaalla?"
+    ],
+    [
+     "kuutti",
+     "Mikä on hylkeen poikasen nimi?"
+    ],
+    [
+     "halli",
+     "Mikä on harmaahylkeen toinen nimi?"
+    ]
+   ]
+  },
+  {
+   "title": "Selkärangattomat (kpl 15)",
+   "items": [
+    [
+     "luita",
+     "Mitä selkärangattomilla eläimillä ei ole?"
+    ],
+    [
+     "kuusi",
+     "Montako jalkaa hyönteisellä on?"
+    ],
+    [
+     "neljä",
+     "Montako siipeä hyönteisellä on?"
+    ],
+    [
+     "kahdeksan",
+     "Montako jalkaa hämähäkillä on?"
+    ],
+    [
+     "kuori ei kasva",
+     "Miksi ravun pitää välillä vaihtaa kuorta?"
+    ],
+    [
+     "sudenkorento",
+     "Mikä hyönteinen voi lentää taaksepäin ja jopa 40 km tunnissa?"
+    ],
+    [
+     "vesimittari",
+     "Mikä hyönteinen luistelee veden pinnalla?"
+    ],
+    [
+     "hevosjuotikas",
+     "Millä eläimellä on imukuppi etupäässä ja takapäässä?"
+    ],
+    [
+     "sinisimpukka",
+     "Mikä simpukka kiinnittyy tiukasti kiviin ja laituripaaluihin?"
+    ],
+    [
+     "rantahämähäkki",
+     "Mikä hämähäkki pystyy juoksemaan veden pinnalla?"
+    ],
+    [
+     "puhtaassa",
+     "Millaisessa vedessä rapu viihtyy?"
+    ]
+   ]
+  },
+  {
+   "title": "Vesien suojelu (kpl 16)",
+   "items": [
+    [
+     "rehevöityminen",
+     "Miksi sanotaan, kun vedessä on paljon leviä ja vesikasveja?"
+    ],
+    [
+     "lannoitteet",
+     "Mitkä pelloilta valuvat aineet rehevöittävät vesiä?"
+    ],
+    [
+     "sinilevät",
+     "Mitkä levät ovat usein myrkyllisiä?"
+    ],
+    [
+     "jätevedenpuhdistamolle",
+     "Minne kodin jätevesi kulkee viemäriputkia pitkin?"
+    ],
+    [
+     "lämmittämiseen tarvitaan paljon energiaa",
+     "Miksi lämmintä vettä on erityisen tärkeää säästää?"
+    ]
+   ]
+  }
+ ]
+}

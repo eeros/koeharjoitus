@@ -111,3 +111,4 @@ del{background:var(--nobg);color:var(--no);border-radius:3px;padding:0 1px}
 .got{color:var(--ok);font-weight:800}
 .say{white-space:nowrap}
 .row.keys{margin-top:8px}.row.keys button{padding:8px 14px;font-size:15px}
+.meter .big{white-space:nowrap}

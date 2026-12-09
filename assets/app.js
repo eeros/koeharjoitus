@@ -169,6 +169,9 @@ const MODES = [
   {id: "words", t: "Sanalista", d: "Kaikki sanat, käännökset piilossa.", need: "words", mathT: "Käsitelista", mathD: "Kaikki käsitteet, vastaukset piilossa."},
   {id: "scope", t: "Koealue", d: "Mitä kokeessa kysytään.", need: "scope"}
 ];
+// Kokeen data voi nimetä tilat uudelleen: "modes": {"words": {"t": "Käsitelista", "d": "..."}}.
+const modeT = (ex, x) => ((ex.modes || {})[x.id] || {}).t || (ex.math && x.mathT) || x.t;
+const modeD = (ex, x) => ((ex.modes || {})[x.id] || {}).d || (ex.math && x.mathD) || x.d;
 function available(ex, need) {
   if (need === "items") return itemsOf(ex).length > 0;
   if (need === "build") return isLang(ex) && buildable(ex).length > 0;
@@ -188,7 +191,7 @@ async function openExam(child, eid, mode) {
     catch (e) { view.innerHTML = '<div class="card lift empty">Kokeen lataus ei onnistunut.</div>'; return; }
   }
   const m = MODES.find(x => x.id === mode && available(ex, x.need));
-  header(m ? (ex.math && m.mathT) || m.t : meta.title, m ? meta.title : meta.subject + " · koe " + relDay(meta.date), true, child.name);
+  header(m ? modeT(ex, m) : meta.title, m ? meta.title : meta.subject + " · koe " + relDay(meta.date), true, child.name);
   const ctx = {child, ex, go: md => location.hash = child.id + "/" + eid + (md ? "/" + md : "")};
   if (!m) return hub(ctx);
   view.innerHTML = '<div id="pane" class="lift" style="position:relative"></div>';
@@ -209,7 +212,7 @@ function hub({child, ex, go}) {
       <div class="bar" style="margin:12px 0 10px"><i style="width:${pct}%"></i></div>
       <p style="margin:0">${esc(ready)}${dueN ? ` <b>${dueN} kerrattavaa odottaa.</b>` : ""}</p>
     </div>
-    <div class="modes">${MODES.filter(x => available(ex, x.need)).map(x => `<button class="mode" data-m="${x.id}"><b>${(ex.math && x.mathT) || x.t}</b><span>${(ex.math && x.mathD) || x.d}</span></button>`).join("")}</div>`;
+    <div class="modes">${MODES.filter(x => available(ex, x.need)).map(x => `<button class="mode" data-m="${x.id}"><b>${esc(modeT(ex, x))}</b><span>${esc(modeD(ex, x))}</span></button>`).join("")}</div>`;
   view.querySelectorAll("[data-m]").forEach(b => b.onclick = () => go(b.dataset.m));
 }
 

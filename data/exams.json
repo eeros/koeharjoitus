@@ -1,5 +1,6 @@
 [
   {"id": "2026-11-taavi-english-text4", "child": "taavi", "subject": "Englanti", "title": "Text 4: Find Lakshmi!", "date": "2026-11-30"},
   {"id": "2026-12-taavi-swedish-ch3", "child": "taavi", "subject": "Ruotsi", "title": "Kpl 3: Vad är din hobby?", "date": "2026-12-08"},
-  {"id": "2026-12-taavi-math-fractions", "child": "taavi", "subject": "Matematiikka", "title": "Koe III: murtoluvut", "date": "2026-12-09"}
+  {"id": "2026-12-taavi-math-fractions", "child": "taavi", "subject": "Matematiikka", "title": "Koe III: murtoluvut", "date": "2026-12-09"},
+  {"id": "2026-12-unto-environment-water", "child": "unto", "subject": "Ympäristöoppi", "title": "Tutkimusretki rannalle", "date": "2026-12-10"}
 ]
